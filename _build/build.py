@@ -121,7 +121,7 @@ def head(title, desc, path, image=None, ld=None, kind="website"):
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar">
   <div class="wrap topbar-in">
-    <a class="logo" href="/">Sanskar Tiwari</a>
+    <a class="logo" href="/">Sanskar<span class="logo-last"> Tiwari</span></a>
     <nav aria-label="Main">
       <a href="/#about">About</a>
       <a href="/#projects">Projects</a>
