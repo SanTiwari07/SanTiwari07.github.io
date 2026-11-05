@@ -1,52 +1,77 @@
 {
-  "projects": [
-    {
-      "slug": "yyhackathon",
-      "name": "YYHackathon",
-      "tagline": "AgroStruxure™ is proposed to Schneider Electric India as an OEM skid and software package…",
-      "category": "agri",
-      "year": 2026,
-      "summary": "AgroStruxure™ is proposed to Schneider Electric India as an OEM skid and software package that extends EcoStruxure™ (Connected Products → Edge Control → Cloud Apps & Analytics).",
-      "body": [
-        "Solar electricity under PM-KUSUM Component B is free to the farmer, so nothing limits pumping, causing severe groundwater table decline. Once irrigation is right-sized, 63.1% (4,137 kWh/yr) of the 4.8 kWp solar array's output sits idle. Meanwhile, 8.37% of perishable horticulture produce rots at the farm gate due to zero chilling (NABCONS 2022)."
-      ],
-      "highlights": [
-        "Control Plane: Sensors (Soil FDR, Pulse Flow, PV, Temp) → ESP32-S3 Edge Controller → Modbus RTU Commands (CiA402 Profile) → Schneider Altivar ATV320 Solar VFD.",
-        "Power Plane: PV Array (4.8 kWp DC Bus) → Power Conversion / Interlocked Switching Stage → Load A (Solar Pump) / Load B (2 MT PCM Chiller)."
-      ],
-      "stack": [
-        "HTML"
-      ],
-      "links": {
-        "github": "https://github.com/SanTiwari07/YYHackathon"
-      },
-      "auto": true
-    }
-  ],
+  "projects": [],
   "meta": {
+    "https://github.com/santiwari07/scopelock": {
+      "pushed": "2026-11-05",
+      "stars": 0
+    },
     "https://github.com/santiwari07/santiwari07": {
-      "pushed": "2026-10-20",
+      "pushed": "2026-11-04",
       "stars": 0
     },
-    "https://github.com/santiwari07/santiwari07.github.io": {
-      "pushed": "2026-10-20",
-      "stars": 0
-    },
-    "https://github.com/santiwari07/chakra": {
-      "pushed": "2026-10-20",
-      "stars": 0
-    },
-    "https://github.com/santiwari07/nivasa": {
-      "pushed": "2026-10-20",
+    "https://github.com/santiwari07/acousticmirrorlens": {
+      "pushed": "2026-11-03",
       "stars": 0
     },
     "https://github.com/santiwari07/leetcodesolved": {
-      "pushed": "2026-10-20",
+      "pushed": "2026-10-29",
       "stars": 0
+    },
+    "https://github.com/santiwari07/railyatri": {
+      "pushed": "2026-10-27",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/nivasa": {
+      "pushed": "2026-10-27",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/humsight": {
+      "pushed": "2026-10-24",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/potholedetection": {
+      "pushed": "2026-10-24",
+      "stars": 9
+    },
+    "https://github.com/santiwari07/agrostruxure": {
+      "pushed": "2026-10-21",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/sudarshan": {
+      "pushed": "2026-10-21",
+      "stars": 2
+    },
+    "https://github.com/santiwari07/prepforge": {
+      "pushed": "2026-10-21",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/smaran": {
+      "pushed": "2026-10-21",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/santiwari07.github.io": {
+      "pushed": "2026-10-21",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/portfolio": {
+      "pushed": "2026-10-21",
+      "stars": 3
+    },
+    "https://github.com/santiwari07/fielddx": {
+      "pushed": "2026-10-21",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/picbtodolist": {
+      "pushed": "2026-10-21",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/kounter": {
+      "pushed": "2026-10-21",
+      "stars": 1
     },
     "https://github.com/santiwari07/leetcodetracker": {
       "pushed": "2026-10-19",
-      "stars": 0
+      "stars": 3
     },
     "https://github.com/santiwari07/bhumi": {
       "pushed": "2026-10-19",
@@ -60,45 +85,13 @@
       "pushed": "2026-10-18",
       "stars": 1
     },
-    "https://github.com/santiwari07/fielddx": {
-      "pushed": "2026-10-16",
-      "stars": 0
-    },
-    "https://github.com/santiwari07/sudarshan": {
-      "pushed": "2026-10-15",
-      "stars": 2
-    },
     "https://github.com/santiwari07/developer-portfolios": {
       "pushed": "2026-10-14",
       "stars": 0
     },
-    "https://github.com/santiwari07/prepforge": {
-      "pushed": "2026-10-13",
-      "stars": 0
-    },
     "https://github.com/santiwari07/narrareel": {
       "pushed": "2026-10-12",
-      "stars": 2
-    },
-    "https://github.com/santiwari07/potholedetection": {
-      "pushed": "2026-10-11",
-      "stars": 9
-    },
-    "https://github.com/santiwari07/portfolio": {
-      "pushed": "2026-10-07",
       "stars": 3
-    },
-    "https://github.com/santiwari07/yyhackathon": {
-      "pushed": "2026-10-04",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/kounter": {
-      "pushed": "2026-10-02",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/smaran": {
-      "pushed": "2026-09-30",
-      "stars": 1
     },
     "https://github.com/santiwari07/insureroute": {
       "pushed": "2026-09-20",
@@ -150,10 +143,6 @@
     },
     "https://github.com/santiwari07/unifithealth": {
       "pushed": "2025-12-10",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/picbtodolist": {
-      "pushed": "2025-12-08",
       "stars": 1
     },
     "https://github.com/santiwari07/firstcustomyolomodel": {

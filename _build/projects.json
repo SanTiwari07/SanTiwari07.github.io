@@ -220,6 +220,139 @@
       "image_alt": "Bhumi overview of monitored fields"
     },
     {
+      "slug": "hum-sight",
+      "name": "HumSight",
+      "tagline": "Vibration inspection from any camera, with agentic vision that removes camera shake first",
+      "category": "vision",
+      "year": 2026,
+      "summary": "HumSight turns a slow-motion phone video into a vibration check. OpenCV 5 measures sub-pixel motion in every patch of the frame, and an agent chooses the next measurement, separating camera shake from a real machine fault before it gives a verdict.",
+      "body": [
+        "Most pumps, fans and compressors in a plant have no vibration sensor. A technician can film one at 240 fps, but a hand-held phone sways far more than the fault moves the image, so a plain motion-magnification pipeline magnifies the shake and reports it as the fault.",
+        "HumSight gives a diagnosis instead of a wobbling video: Alarm, Normal or Inconclusive, the numbers behind it, a magnified view of only the faulty region in only its frequency band, and a work order. The whole OpenCV pipeline and the agent run in one AWS Lambda call."
+      ],
+      "highlights": [
+        "Phase correlation and an FFT turn every patch of the video into a virtual vibration sensor",
+        "Camera shake is measured on the background, removed and named in the report",
+        "Right on 12 of 12 test clips, against 5 of 12 for a fixed magnification pipeline",
+        "The language model never invents a number: a guard checks every number in its summary against the measurements",
+        "Answers Inconclusive, with what to change, when aliasing, flicker or low texture make a result untrustworthy"
+      ],
+      "stack": [
+        "Python",
+        "OpenCV 5",
+        "NumPy",
+        "Gemini",
+        "AWS Lambda"
+      ],
+      "links": {
+        "github": "https://github.com/SanTiwari07/HumSight",
+        "demo": "https://santiwari07.github.io/HumSight/",
+        "video": "https://youtu.be/VsnxVrgh-zU"
+      },
+      "image": "https://raw.githubusercontent.com/SanTiwari07/HumSight/main/docs/brand/banner.jpg",
+      "image_alt": "HumSight case card: localized vibration at 22.7 Hz on a washing machine drum, camera shake removed",
+      "team": [
+        {
+          "name": "Shambhavi Patil"
+        }
+      ]
+    },
+    {
+      "slug": "acoustic-mirror",
+      "name": "AcousticMirror",
+      "tagline": "AR lens for Snap Spectacles that shows where your speakers' sound bounces off the room",
+      "category": "tools",
+      "year": 2026,
+      "summary": "AcousticMirror is an AR lens for Snap Spectacles that does the studio mirror trick on your own. It works out where each speaker's sound reflects off the walls and desk on its way to your ears, shows the delay and the frequency it cancels, and guides you to place absorber panels.",
+      "body": [
+        "Sound from a studio monitor reaches your ears twice: straight, and after bouncing off a side wall or the desk. The late copy cancels some frequencies and the mix sounds hollow. Engineers find the bounce point by sliding a mirror along the wall, which needs a second person.",
+        "On Spectacles your head is the listening position, so the lens takes the place of that second person. The reflection points are recomputed every frame from where your head is, so the rings move with you as you walk."
+      ],
+      "highlights": [
+        "Guides speaker placement to a 60° listening triangle",
+        "An image-source solver finds the left wall, right wall and desk reflection for each speaker, every frame",
+        "Each point shows its delay in milliseconds and the first frequency it cancels",
+        "Absorber panels snap onto the points, and the audio moves from hollow to clean as you treat the room",
+        "A reflection is drawn only if it lands on a real surface, never in mid-air"
+      ],
+      "stack": [
+        "TypeScript",
+        "Lens Studio",
+        "Snap Spectacles",
+        "Spatial audio"
+      ],
+      "links": {
+        "github": "https://github.com/SanTiwari07/AcousticMirrorLens",
+        "video": "https://youtu.be/rUffGjGU8b4"
+      },
+      "image": "https://raw.githubusercontent.com/SanTiwari07/AcousticMirrorLens/main/docs/brand/banner.png",
+      "image_alt": "AcousticMirror: a left wall reflection that arrives 3.2 ms late and cancels near 157 Hz",
+      "team": [
+        {
+          "name": "Shambhavi Patil"
+        }
+      ]
+    },
+    {
+      "slug": "railyatri",
+      "name": "RailYatri",
+      "tagline": "Railway reservation system where PostgreSQL itself guarantees a berth is sold once",
+      "category": "tools",
+      "year": 2026,
+      "summary": "RailYatri is a full-stack railway reservation system on PostgreSQL, FastAPI, React and TypeScript: train search, seat availability, booking, wallet payments, e-tickets, cancellations, refunds and analytics, with the hard rules enforced inside the database.",
+      "body": [
+        "When Tatkal opens, hundreds of people press Book on the same few berths in the same second. RailYatri answers the hard questions inside PostgreSQL, where a buggy client cannot skip them: a berth is free only for a stretch of the route, it is sold exactly once, a retried payment charges once, and a cancellation promotes RAC and waiting-list passengers in order.",
+        "Built by 17 students in six groups, each owning one module of the same schema. I worked on the rail network and journey planner: station search over 8,151 stations, and direct and one-change journeys over 186,124 timetable rows."
+      ],
+      "highlights": [
+        "35 tables in 3NF across 73 idempotent migrations",
+        "An exclusion constraint on berth, date and stop range: twenty parallel requests for the last berth sell it once",
+        "Double-entry wallet ledger checked by a deferred constraint trigger at commit",
+        "Row-level security hides other people's bookings even if the API forgets a WHERE",
+        "Trigram station autocomplete and one-change journey search with window functions"
+      ],
+      "stack": [
+        "PostgreSQL",
+        "FastAPI",
+        "Python",
+        "React",
+        "TypeScript"
+      ],
+      "links": {
+        "github": "https://github.com/SanTiwari07/RailYatri",
+        "demo": "https://railyatrifrontend.vercel.app"
+      },
+      "image": "https://raw.githubusercontent.com/SanTiwari07/RailYatri/main/docs/brand/banner.jpg",
+      "image_alt": "RailYatri: search a train, hold a berth, pay from a wallet, carry a QR ticket"
+    },
+    {
+      "slug": "agro-struxure",
+      "name": "AgroStruxure",
+      "tagline": "Solar pump controller that moves surplus solar power from irrigation to farm-gate cold storage",
+      "category": "agri",
+      "year": 2026,
+      "summary": "AgroStruxure is a design for an edge controller and software package that turns a solar pump inverter into a small farm energy hub: it stops irrigation once the crop has its water and sends the surplus solar power to a shared cold store.",
+      "body": [
+        "Solar power from PM-KUSUM pumps is free to the farmer, so nothing limits pumping and groundwater falls. Once irrigation is right-sized, about 63% of a 4.8 kWp array's output sits idle, while 8.37% of perishable produce rots at the farm gate for lack of chilling.",
+        "An ESP32-S3 controller works out the crop's water entitlement with FAO-56, watches soil moisture, stops the pump at field capacity, and switches the array through interlocked contactors to a 2 MT phase-change cold store shared by four farms. Designed with my team Paladrex as an extension of Schneider Electric's EcoStruxure; the repository holds the specifications, research, impact model and pitch deck."
+      ],
+      "highlights": [
+        "FAO-56 Penman-Monteith water entitlement with dual-depth soil moisture probes",
+        "Modbus RTU control of the Altivar ATV320 solar VFD from an ESP32-S3",
+        "Controlled zero-current changeover between pump and chiller through interlocked TeSys D contactors",
+        "Executable impact model behind every number in the pitch"
+      ],
+      "stack": [
+        "ESP32-S3",
+        "Modbus RTU",
+        "Python",
+        "IoT"
+      ],
+      "links": {
+        "github": "https://github.com/SanTiwari07/AgroStruxure"
+      }
+    },
+    {
       "slug": "smaran",
       "name": "Smaran",
       "tagline": "Offline-first memory and intelligence for edge fleets, built on Qdrant Edge",
