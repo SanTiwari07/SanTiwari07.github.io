@@ -3,6 +3,7 @@
 Usage (from the repo root):  python _build/build.py
 Edit projects.json to add or change projects, then run this again and commit.
 """
+import hashlib
 import html
 import json
 import shutil
@@ -12,6 +13,8 @@ from pathlib import Path
 BUILD = Path(__file__).resolve().parent
 ROOT = BUILD.parent
 SITE = "https://santiwari07.github.io"
+# Changes whenever style.css does, so browsers never pair new pages with a cached old stylesheet.
+CSS_VERSION = hashlib.sha1((ROOT / "assets" / "style.css").read_bytes()).hexdigest()[:8]
 
 # Paste the content="..." value of Google Search Console's HTML-tag verification here.
 GOOGLE_VERIFICATION = "Kd4qy_v7eZxDXbZWmEYi1RAqnSe9DXiDpP45ADvpNmk"
@@ -111,7 +114,7 @@ def head(title, desc, path, image=None, ld=None, kind="website"):
 <meta name="theme-color" content="#030303">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 {FONTS}
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v={CSS_VERSION}">
 {ld_tag}
 </head>
 <body>
