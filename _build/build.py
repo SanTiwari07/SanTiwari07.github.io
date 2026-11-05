@@ -222,16 +222,24 @@ def build_index(data):
   <div class="hero-ghost" aria-hidden="true">SANSKAR TIWARI</div>
   <div class="hero-streaks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
   <div class="wrap">
-    <p class="eyebrow mono">Software Engineer Intern · AI, computer vision &amp; embedded systems</p>
-    <h1><span>Sanskar</span> <span>Tiwari</span></h1>
-    <p class="aka mono">aka <strong>santiwari07</strong> · sanskarmakesstuff</p>
-    <p class="lede">I build systems that combine software, hardware and machine learning: a YOLOv8 and dual-ESP32 pothole rig,
-    a sandbox that takes apart fake banking apps, satellite tools that tell field officers which farms to visit first.
-    Most of what I know I learned by building, breaking and debugging real systems.</p>
-    <div class="cta">
-      <a class="btn primary" href="#projects">View Work</a>
-      <a class="btn" href="https://github.com/SanTiwari07" rel="me noopener">GitHub ↗</a>
-      <a class="text-link" href="https://www.linkedin.com/in/santiwari07" rel="me noopener">LinkedIn</a>
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow mono">Software Engineer Intern · AI, computer vision &amp; embedded systems</p>
+        <h1><span>Sanskar</span> <span>Tiwari</span></h1>
+        <p class="aka mono">aka <strong>santiwari07</strong> · sanskarmakesstuff</p>
+        <p class="lede">I build systems that combine software, hardware and machine learning: a YOLOv8 and dual-ESP32 pothole rig,
+        a sandbox that takes apart fake banking apps, satellite tools that tell field officers which farms to visit first.
+        Most of what I know I learned by building, breaking and debugging real systems.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Work</a>
+          <a class="btn" href="https://github.com/SanTiwari07" rel="me noopener">GitHub ↗</a>
+          <a class="text-link" href="https://www.linkedin.com/in/santiwari07" rel="me noopener">LinkedIn</a>
+        </div>
+      </div>
+      <figure class="hero-portrait">
+        <img src="/assets/img/portrait.webp" alt="Illustrated portrait of Sanskar Tiwari" width="1254" height="1254"
+             fetchpriority="high" decoding="async">
+      </figure>
     </div>
     <dl class="stats">
       <div><dt class="mono">TechFiesta '26</dt><dd>International gold</dd></div>

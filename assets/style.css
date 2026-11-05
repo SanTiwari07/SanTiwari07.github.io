@@ -109,6 +109,18 @@ p { margin: 0 0 1rem; }
 .hero-streaks i:nth-child(3) { width: 260px; right: 30%; top: 82%; }
 .hero-streaks i:nth-child(4) { width: 120px; right: 2%; top: 70%; opacity: .3; }
 .hero .wrap { position: relative; }
+.hero-grid { display: grid; gap: 32px; }
+.hero-text { min-width: 0; }
+.hero-portrait {
+  order: -1; width: min(220px, 60vw); margin: 0;
+  -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent);
+  mask-image: radial-gradient(closest-side, #000 72%, transparent);
+}
+.hero-portrait img { width: 100%; height: auto; }
+@media (min-width: 900px) {
+  .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(300px, 440px); align-items: center; gap: 48px; }
+  .hero-portrait { order: 0; width: 100%; }
+}
 .hero h1 { font-size: clamp(3.2rem, 9vw, 6.5rem); font-weight: 600; line-height: 0.98; }
 .hero h1 span { display: block; }
 .aka { color: var(--muted); margin: 18px 0 18px; font-size: 0.85rem; }
