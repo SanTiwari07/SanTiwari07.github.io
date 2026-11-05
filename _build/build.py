@@ -28,7 +28,7 @@ PERSON = {
         ("LinkedIn", "https://www.linkedin.com/in/santiwari07"),
         ("Kaggle", "https://www.kaggle.com/santiwari07"),
         ("Research paper", "https://zenodo.org/records/20760578"),
-        ("YouTube", "https://www.youtube.com/channel/UCFehdcKwzbkUomeo2yOG1Mw"),
+        ("YouTube", "https://www.youtube.com/@santiwari07"),
         ("Instagram", "https://www.instagram.com/sanskarmakesstuff/"),
         ("LeetCode", "https://leetcode.com/u/santiwari07/"),
         ("Portfolio", "https://santiwari07.qzz.io/"),
