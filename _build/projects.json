@@ -79,6 +79,40 @@
       "image_alt": "NarraReel caption styles with each word highlighted as it is spoken"
     },
     {
+      "slug": "snipmint",
+      "name": "Snipmint",
+      "tagline": "Paste a YouTube link, get vertical Shorts with captions people watch to the end",
+      "category": "tools",
+      "featured": true,
+      "year": 2026,
+      "summary": "Snipmint finds the best moments in a long video, cuts them, crops them to 9:16 around the speaker and adds word-by-word animated captions. It runs on your own computer, works with no API key, and gets smarter with an optional Gemini key.",
+      "body": [
+        "Turning a long video into Shorts by hand means scrubbing for the good parts, reframing every shot and styling captions one clip at a time. Snipmint does the repetitive work and leaves the choices to you: it shows the best moments as cards with a score and a reason, and you pick the ones you want.",
+        "Free mode scores moments with YouTube replay data, strong opening lines, loudness and keywords, and transcribes locally with Whisper. Advanced mode adds a Gemini key so the transcript is read like an editor would, with platform-specific titles and hooks. If Gemini fails, it falls back to the free analysis and says so."
+      ],
+      "highlights": [
+        "Best-moment detection with a score and a reason for every clip, 30 to 60 seconds by default",
+        "Speaker-tracking 9:16 crop, stacked two-shots, and full-frame mode for screen recordings",
+        "Ten caption styles rendered word by word, with a live preview",
+        "Runs locally in Docker, with MP4 export levelled to -14 LUFS, SRT subtitles and suggested titles"
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "React",
+        "TypeScript",
+        "Whisper",
+        "FFmpeg",
+        "Gemini",
+        "Docker"
+      ],
+      "links": {
+        "github": "https://github.com/SanTiwari07/Snipmint"
+      },
+      "image": "https://raw.githubusercontent.com/SanTiwari07/Snipmint/main/docs/assets/presets.png",
+      "image_alt": "Snipmint caption style presets for vertical Shorts"
+    },
+    {
       "slug": "pothole-detection",
       "name": "IPDS: Intelligent Pothole Detection System",
       "short": "Pothole Detection (IPDS)",

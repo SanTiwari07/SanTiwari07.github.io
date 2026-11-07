@@ -23,6 +23,7 @@ PERSON = {
     "name": "Sanskar Tiwari",
     "handle": "santiwari07",
     "role": "ENTC student at PICT Pune building AI, computer vision and embedded systems",
+    "email": "sanskartiwari.work07@gmail.com",
     "links": [
         ("GitHub", "https://github.com/SanTiwari07"),
         ("LinkedIn", "https://www.linkedin.com/in/santiwari07"),
@@ -83,6 +84,7 @@ def person_ld():
         "knowsAbout": ["Computer Vision", "Embedded Systems", "Machine Learning", "LLM integration",
                        "Android security", "ESP32", "YOLOv8"],
         "sameAs": [url for _, url in PERSON["links"]],
+        "email": "mailto:" + PERSON["email"],
     }
 
 
@@ -135,6 +137,7 @@ def head(title, desc, path, image=None, ld=None, kind="website"):
 
 def foot():
     links = " ".join(f'<a href="{e(u)}" rel="me noopener">{e(n)}</a>' for n, u in PERSON["links"])
+    links += f' <a href="mailto:{e(PERSON["email"])}">Email</a>'
     return f"""<footer class="foot">
   <div class="wrap">
     <p class="foot-name">Sanskar Tiwari <span class="mono">· santiwari07</span></p>
@@ -291,7 +294,8 @@ def build_index(data):
       and AI that stays inside deterministic rules so it can be trusted with money, crops or security decisions.</p>
       <p>Right now I'm building AI-native Android apps that combine the Gemini API with real-world sensor data.
       I'm open to internships and collaborations, and the fastest way to reach me is
-      <a href="https://www.linkedin.com/in/santiwari07" rel="me noopener">LinkedIn</a>.</p>
+      <a href="https://www.linkedin.com/in/santiwari07" rel="me noopener">LinkedIn</a>, or email me at
+      <a href="mailto:sanskartiwari.work07@gmail.com">sanskartiwari.work07@gmail.com</a>.</p>
     </div>
     <div>
       <h3 class="group-h mono">Find me elsewhere</h3>
