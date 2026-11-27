@@ -45,6 +45,8 @@ ACHIEVEMENTS = [
      "National runner-up · ₹15 lakh government grant for development · Presented to the Maharashtra CM", None),
     ("Top 3", "VOIS Innovation Marathon 2.0 · KrishiSaarthi",
      "Vodafone Idea Foundation · Top 3 of 630+ teams · ₹2,00,000 cash prize", None),
+    ("3rd place", "Learn AR with SPECS (October 2026) · AcousticMirror",
+     "Snap Inc. · Nov 2026 · $500 team prize · Built with Shambhavi Patil", "/projects/acoustic-mirror/"),
     ("Paper", "Real-Time Pothole Detection Based on Vision-Dominant Sensor Fusion and Dual ESP32 Architecture",
      "Preprint on Zenodo · DOI 10.5281/zenodo.20760578", "/projects/pothole-detection/"),
 ]
@@ -152,7 +154,7 @@ def foot():
 
 def link_buttons(links):
     labels = [("demo", "Live demo"), ("website", "Project site"), ("video", "Watch video"),
-              ("paper", "Read the paper"), ("github", "Source on GitHub")]
+              ("paper", "Read the paper"), ("devpost", "View on Devpost"), ("github", "Source on GitHub")]
     out = []
     for key, label in labels:
         if key in links:
@@ -203,7 +205,7 @@ def build_index(data):
             groups.append(f'<section class="group" aria-labelledby="g-{key}"><h3 id="g-{key}" class="group-h mono">'
                           f'{e(label)} <span class="count">{len(items)}</span></h3><ul class="rows">'
                           + "".join(row(p) for p in items) + "</ul></section>")
-    ach = "".join(f'<li><span class="badge mono" data-kind="{e(k.split()[0].lower())}">{e(k)}</span>'
+    ach = "".join(f'<li><span class="badge mono" data-kind="{e("top" if k == "3rd place" else k.split()[0].lower())}">{e(k)}</span>'
                   f'<div><strong>{f"<a href={chr(34)}{u}{chr(34)}>{e(t)}</a>" if u else e(t)}</strong>'
                   f'<span class="muted">{e(s)}</span></div></li>'
                   for k, t, s, u in ACHIEVEMENTS)
@@ -249,7 +251,7 @@ def build_index(data):
     </div>
     <dl class="stats">
       <div><dt class="mono">TechFiesta '26</dt><dd>International gold</dd></div>
-      <div><dt class="mono">4×</dt><dd>Hackathon podiums</dd></div>
+      <div><dt class="mono">5×</dt><dd>Hackathon podiums</dd></div>
       <div><dt class="mono">{len(projects)}</dt><dd>Projects documented</dd></div>
       <div><dt class="mono">1</dt><dd>Research preprint</dd></div>
     </dl>
@@ -278,7 +280,7 @@ def build_index(data):
 
 <section id="achievements" class="section">
   <div class="wrap">
-    <div class="section-h"><p class="label mono"><span>03</span> / Recognition</p><h2>Four podiums, two first places.</h2></div>
+    <div class="section-h"><p class="label mono"><span>03</span> / Recognition</p><h2>Five podiums, two first places.</h2></div>
     <ul class="awards">{ach}</ul>
   </div>
 </section>
@@ -363,7 +365,7 @@ def build_project(p, data, prev, nxt):
   <p class="lead">{e(p['summary'])}</p>
   {paras}
   {f'<h2>What it does</h2><ul class="ticks">{hl}</ul>' if hl else ''}
-  {f'<h2>Thank you</h2><blockquote class="thanks">{e(p["thanks"])}</blockquote>' if p.get("thanks") else ''}
+{f'  <h2>Thank you</h2><blockquote class="thanks">{e(p["thanks"])}</blockquote>' if p.get("thanks") else ''}
   <h2>Built with</h2>
   <ul class="chips big">{chips(p['stack'])}</ul>
 

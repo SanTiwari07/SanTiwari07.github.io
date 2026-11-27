@@ -50,7 +50,7 @@
   <p class="lead">HumSight turns a slow-motion phone video into a vibration check. OpenCV 5 measures sub-pixel motion in every patch of the frame, and an agent chooses the next measurement, separating camera shake from a real machine fault before it gives a verdict.</p>
   <p>Most pumps, fans and compressors in a plant have no vibration sensor. A technician can film one at 240 fps, but a hand-held phone sways far more than the fault moves the image, so a plain motion-magnification pipeline magnifies the shake and reports it as the fault.</p><p>HumSight gives a diagnosis instead of a wobbling video: Alarm, Normal or Inconclusive, the numbers behind it, a magnified view of only the faulty region in only its frequency band, and a work order. The whole OpenCV pipeline and the agent run in one AWS Lambda call.</p>
   <h2>What it does</h2><ul class="ticks"><li>Phase correlation and an FFT turn every patch of the video into a virtual vibration sensor</li><li>Camera shake is measured on the background, removed and named in the report</li><li>Right on 12 of 12 test clips, against 5 of 12 for a fixed magnification pipeline</li><li>The language model never invents a number: a guard checks every number in its summary against the measurements</li><li>Answers Inconclusive, with what to change, when aliasing, flicker or low texture make a result untrustworthy</li></ul>
-  
+
   <h2>Built with</h2>
   <ul class="chips big"><li>Python</li><li>OpenCV 5</li><li>NumPy</li><li>Gemini</li><li>AWS Lambda</li></ul>
 

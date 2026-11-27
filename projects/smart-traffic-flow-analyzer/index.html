@@ -13,13 +13,13 @@
 <meta property="og:title" content="Smart Traffic Flow Analyzer: Traffic signals that adapt to live vehicle density using YOLOv8 and ESP32 | Sanskar Tiwari (santiwari07)">
 <meta property="og:description" content="A real-time traffic signal system that counts vehicles with YOLOv8 and SORT and changes green-light timing on the fly based on traffic density, with an…">
 <meta property="og:url" content="https://santiwari07.github.io/projects/smart-traffic-flow-analyzer/">
-<meta property="og:image" content="https://santiwari07.github.io/assets/og.png">
+<meta property="og:image" content="https://github.com/user-attachments/assets/a848f502-9981-404d-86c6-318361dd2e40">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#030303">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Inter+Tight:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v=a72ecebe">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "@id": "https://santiwari07.github.io/projects/smart-traffic-flow-analyzer/#project", "name": "Smart Traffic Flow Analyzer", "description": "A real-time traffic signal system that counts vehicles with YOLOv8 and SORT and changes green-light timing on the fly based on traffic density, with an ESP32 driving the signal display.", "url": "https://santiwari07.github.io/projects/smart-traffic-flow-analyzer/", "codeRepository": "https://github.com/SanTiwari07/SmartTrafficFlowAnalyzer", "keywords": "Python, YOLOv8, OpenCV, SORT, ESP32, TCP", "dateCreated": "2026", "author": {"@id": "https://santiwari07.github.io/#person"}, "creator": {"@id": "https://santiwari07.github.io/#person"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Sanskar Tiwari", "item": "https://santiwari07.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://santiwari07.github.io/#projects"}, {"@type": "ListItem", "position": 3, "name": "Smart Traffic Flow Analyzer", "item": "https://santiwari07.github.io/projects/smart-traffic-flow-analyzer/"}]}, {"@type": "Person", "@id": "https://santiwari07.github.io/#person", "name": "Sanskar Tiwari", "alternateName": "santiwari07", "url": "https://santiwari07.github.io/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "@id": "https://santiwari07.github.io/projects/smart-traffic-flow-analyzer/#project", "name": "Smart Traffic Flow Analyzer", "description": "A real-time traffic signal system that counts vehicles with YOLOv8 and SORT and changes green-light timing on the fly based on traffic density, with an ESP32 driving the signal display.", "url": "https://santiwari07.github.io/projects/smart-traffic-flow-analyzer/", "codeRepository": "https://github.com/SanTiwari07/SmartTrafficFlowAnalyzer", "keywords": "Python, YOLOv8, OpenCV, SORT, ESP32, TCP", "dateCreated": "2026", "author": {"@id": "https://santiwari07.github.io/#person"}, "creator": {"@id": "https://santiwari07.github.io/#person"}, "image": "https://github.com/user-attachments/assets/a848f502-9981-404d-86c6-318361dd2e40"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Sanskar Tiwari", "item": "https://santiwari07.github.io/"}, {"@type": "ListItem", "position": 2, "name": "Projects", "item": "https://santiwari07.github.io/#projects"}, {"@type": "ListItem", "position": 3, "name": "Smart Traffic Flow Analyzer", "item": "https://santiwari07.github.io/projects/smart-traffic-flow-analyzer/"}]}, {"@type": "Person", "@id": "https://santiwari07.github.io/#person", "name": "Sanskar Tiwari", "alternateName": "santiwari07", "url": "https://santiwari07.github.io/"}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -44,11 +44,11 @@
   <div class="cta"><a class="btn primary" href="https://github.com/SanTiwari07/SmartTrafficFlowAnalyzer" rel="noopener">Source on GitHub <span aria-hidden="true">↗</span></a></div>
 </div>
 <div class="wrap narrow">
-  
+  <figure class="shot"><img src="https://github.com/user-attachments/assets/a848f502-9981-404d-86c6-318361dd2e40" alt="Vehicle detection output from Smart Traffic Flow Analyzer" decoding="async"></figure>
   <p class="lead">A real-time traffic signal system that counts vehicles with YOLOv8 and SORT and changes green-light timing on the fly based on traffic density, with an ESP32 driving the signal display.</p>
   <p>Conventional traffic signals run on fixed timing plans that ignore real-time traffic. That wastes green time when roads are empty and causes congestion when they are full.</p><p>This system detects and tracks vehicles in a region of interest, averages density over a 5-second sliding window and adjusts the remaining green phase, within safe minimum and maximum bounds.</p>
   <h2>What it does</h2><ul class="ticks"><li>Vehicle detection and tracking with YOLOv8 and SORT</li><li>Dynamic green time from a 5-second sliding average of vehicle density</li><li>Safety constraints keep green time within a configured range (for example 30–90 seconds)</li><li>Signal phase and countdown sent to an ESP32 over TCP for physical LEDs</li></ul>
-  
+
   <h2>Built with</h2>
   <ul class="chips big"><li>Python</li><li>YOLOv8</li><li>OpenCV</li><li>SORT</li><li>ESP32</li><li>TCP</li></ul>
 

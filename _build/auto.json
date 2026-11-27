@@ -1,24 +1,120 @@
 {
   "projects": [],
   "meta": {
-    "https://github.com/santiwari07/scopelock": {
-      "pushed": "2026-11-05",
-      "stars": 0
-    },
     "https://github.com/santiwari07/santiwari07": {
-      "pushed": "2026-11-04",
+      "pushed": "2026-11-27",
       "stars": 0
     },
-    "https://github.com/santiwari07/acousticmirrorlens": {
-      "pushed": "2026-11-03",
+    "https://github.com/santiwari07/gazeanchor": {
+      "pushed": "2026-11-26",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/baitcheck": {
+      "pushed": "2026-11-22",
       "stars": 0
     },
     "https://github.com/santiwari07/leetcodesolved": {
-      "pushed": "2026-10-29",
+      "pushed": "2026-11-12",
       "stars": 0
     },
+    "https://github.com/santiwari07/snipmint": {
+      "pushed": "2026-11-08",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/scopelock": {
+      "pushed": "2026-11-08",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/portfolio": {
+      "pushed": "2026-11-07",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/santiwari07.github.io": {
+      "pushed": "2026-11-07",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/smaran": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
     "https://github.com/santiwari07/railyatri": {
-      "pushed": "2026-10-27",
+      "pushed": "2026-11-05",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/sudarshan": {
+      "pushed": "2026-11-05",
+      "stars": 2
+    },
+    "https://github.com/santiwari07/smarttrafficflowanalyzer": {
+      "pushed": "2026-11-05",
+      "stars": 2
+    },
+    "https://github.com/santiwari07/unifithealth": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/prepforge": {
+      "pushed": "2026-11-05",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/picbtodolist": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/narrareel": {
+      "pushed": "2026-11-05",
+      "stars": 4
+    },
+    "https://github.com/santiwari07/insureroute": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/gramdrishti": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/fielddx": {
+      "pushed": "2026-11-05",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/bhumi": {
+      "pushed": "2026-11-05",
+      "stars": 0
+    },
+    "https://github.com/santiwari07/aviro": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/potholedetection": {
+      "pushed": "2026-11-05",
+      "stars": 10
+    },
+    "https://github.com/santiwari07/oopminiproject": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/agriadvisor": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/prometheus": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/nova": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/codezerostockitup": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/musicloader": {
+      "pushed": "2026-11-05",
+      "stars": 1
+    },
+    "https://github.com/santiwari07/acousticmirrorlens": {
+      "pushed": "2026-11-03",
       "stars": 0
     },
     "https://github.com/santiwari07/nivasa": {
@@ -29,39 +125,7 @@
       "pushed": "2026-10-24",
       "stars": 0
     },
-    "https://github.com/santiwari07/potholedetection": {
-      "pushed": "2026-10-24",
-      "stars": 9
-    },
     "https://github.com/santiwari07/agrostruxure": {
-      "pushed": "2026-10-21",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/sudarshan": {
-      "pushed": "2026-10-21",
-      "stars": 2
-    },
-    "https://github.com/santiwari07/prepforge": {
-      "pushed": "2026-10-21",
-      "stars": 0
-    },
-    "https://github.com/santiwari07/smaran": {
-      "pushed": "2026-10-21",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/santiwari07.github.io": {
-      "pushed": "2026-10-21",
-      "stars": 0
-    },
-    "https://github.com/santiwari07/portfolio": {
-      "pushed": "2026-10-21",
-      "stars": 3
-    },
-    "https://github.com/santiwari07/fielddx": {
-      "pushed": "2026-10-21",
-      "stars": 0
-    },
-    "https://github.com/santiwari07/picbtodolist": {
       "pushed": "2026-10-21",
       "stars": 1
     },
@@ -73,45 +137,13 @@
       "pushed": "2026-10-19",
       "stars": 3
     },
-    "https://github.com/santiwari07/bhumi": {
-      "pushed": "2026-10-19",
-      "stars": 0
-    },
     "https://github.com/santiwari07/ep": {
       "pushed": "2026-10-19",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/gramdrishti": {
-      "pushed": "2026-10-18",
       "stars": 1
     },
     "https://github.com/santiwari07/developer-portfolios": {
       "pushed": "2026-10-14",
       "stars": 0
-    },
-    "https://github.com/santiwari07/narrareel": {
-      "pushed": "2026-10-12",
-      "stars": 3
-    },
-    "https://github.com/santiwari07/insureroute": {
-      "pushed": "2026-09-20",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/nova": {
-      "pushed": "2026-09-14",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/aviro": {
-      "pushed": "2026-09-05",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/prometheus": {
-      "pushed": "2026-07-22",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/agriadvisor": {
-      "pushed": "2026-04-12",
-      "stars": 1
     },
     "https://github.com/santiwari07/plantdiseasedetector": {
       "pushed": "2026-04-04",
@@ -125,24 +157,8 @@
       "pushed": "2026-01-05",
       "stars": 1
     },
-    "https://github.com/santiwari07/smarttrafficflowanalyzer": {
-      "pushed": "2026-01-04",
-      "stars": 2
-    },
-    "https://github.com/santiwari07/codezerostockitup": {
-      "pushed": "2026-01-04",
-      "stars": 1
-    },
     "https://github.com/santiwari07/selfvideoclipgenerator": {
       "pushed": "2025-12-19",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/musicloader": {
-      "pushed": "2025-12-18",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/unifithealth": {
-      "pushed": "2025-12-10",
       "stars": 1
     },
     "https://github.com/santiwari07/firstcustomyolomodel": {
@@ -155,10 +171,6 @@
     },
     "https://github.com/santiwari07/resistorcolorcode": {
       "pushed": "2025-08-08",
-      "stars": 1
-    },
-    "https://github.com/santiwari07/oopminiproject": {
-      "pushed": "2025-06-20",
       "stars": 1
     },
     "https://github.com/santiwari07/gpacalculatorsem2": {

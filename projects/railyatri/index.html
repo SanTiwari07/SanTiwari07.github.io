@@ -49,7 +49,7 @@
   <p class="lead">RailYatri is a full-stack railway reservation system on PostgreSQL, FastAPI, React and TypeScript: train search, seat availability, booking, wallet payments, e-tickets, cancellations, refunds and analytics, with the hard rules enforced inside the database.</p>
   <p>When Tatkal opens, hundreds of people press Book on the same few berths in the same second. RailYatri answers the hard questions inside PostgreSQL, where a buggy client cannot skip them: a berth is free only for a stretch of the route, it is sold exactly once, a retried payment charges once, and a cancellation promotes RAC and waiting-list passengers in order.</p><p>Built by 17 students in six groups, each owning one module of the same schema. I worked on the rail network and journey planner: station search over 8,151 stations, and direct and one-change journeys over 186,124 timetable rows.</p>
   <h2>What it does</h2><ul class="ticks"><li>35 tables in 3NF across 73 idempotent migrations</li><li>An exclusion constraint on berth, date and stop range: twenty parallel requests for the last berth sell it once</li><li>Double-entry wallet ledger checked by a deferred constraint trigger at commit</li><li>Row-level security hides other people&#x27;s bookings even if the API forgets a WHERE</li><li>Trigram station autocomplete and one-change journey search with window functions</li></ul>
-  
+
   <h2>Built with</h2>
   <ul class="chips big"><li>PostgreSQL</li><li>FastAPI</li><li>Python</li><li>React</li><li>TypeScript</li></ul>
 
@@ -79,7 +79,7 @@
   <a href="/projects/acoustic-mirror/">
     <span class="row-name">AcousticMirror</span>
     <span class="row-tag">AR lens for Snap Spectacles that shows where your speakers&#x27; sound bounces off the room</span>
-    <span class="row-meta mono">2026</span>
+    <span class="row-meta mono">2026 · Learn AR with SPECS (October 2026) · 3rd place</span>
   </a>
 </li></ul>
 
