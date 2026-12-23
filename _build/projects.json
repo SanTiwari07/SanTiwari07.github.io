@@ -344,7 +344,7 @@
       "body": [
         "Sound from a studio monitor reaches your ears twice: straight, and after bouncing off a side wall or the desk. The late copy cancels some frequencies and the mix sounds hollow. Engineers find the bounce point by sliding a mirror along the wall, which needs a second person.",
         "On Spectacles your head is the listening position, so the lens takes the place of that second person. The reflection points are recomputed every frame from where your head is, so the rings move with you as you walk.",
-        "Snap Inc. awarded AcousticMirror third place at Learn AR with SPECS (October 2026), hosted on Devpost, from a top-10 shortlist.",
+        "Snap Inc. awarded AcousticMirror third place at Learn AR with SPECS (October 2026), hosted on Devpost, from a top-10 shortlist. We earned a $500 team prize.",
         "All six automated LEAF scenarios passed in Lens Studio Preview. Real-room scanning and on-device testing are next."
       ],
       "highlights": [

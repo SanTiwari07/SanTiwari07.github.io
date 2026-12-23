@@ -46,7 +46,7 @@ ACHIEVEMENTS = [
     ("Top 3", "VOIS Innovation Marathon 2.0 · KrishiSaarthi",
      "Vodafone Idea Foundation with Edunet Foundation · Top 3 of 600+ teams", None),
     ("3rd place", "Learn AR with SPECS · AcousticMirror",
-     "Snap Inc. · Oct 2026 · Built with Shambhavi Patil", "/projects/acoustic-mirror/"),
+     "International hackathon by Snap Inc. · $500 team prize · Oct 2026 · Built with Shambhavi Patil", "/projects/acoustic-mirror/"),
     ("Honorable mention", "STEM2Connect AI Hackathon 2026 · PyroGate",
      "Recognition, separate from the placements · Built with Shambhavi Patil", "/projects/pyro-gate/"),
     ("Paper", "Real-Time Pothole Detection Based on Vision-Dominant Sensor Fusion and Dual ESP32 Architecture",
