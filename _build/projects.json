@@ -292,6 +292,48 @@
       ]
     },
     {
+      "slug": "pyro-gate",
+      "name": "PyroGate",
+      "tagline": "Spots battery hazards in recycling before they reach the compactor",
+      "category": "vision",
+      "year": 2026,
+      "event": "STEM2Connect AI Hackathon 2026 · Honorable mention",
+      "summary": "PyroGate inspects a photo of waste at the intake, looks for lithium-ion batteries with a local detection model, and lets fixed safety rules decide whether the item is quarantined or held.",
+      "body": [
+        "A discarded lithium-ion cell can look like ordinary dry recycling, and crushing one in a compactor can start a fire. PyroGate puts a check before compaction, when a visible hazard can still be set aside.",
+        "The model never drives the gate directly. Live uploads can only be quarantined or held, and every inspection is saved with its reason and the controller's receipt.",
+        "In internal tests the detector located 87.78% of hazards, with a P95 inference time of 22.8 ms on a CPU. It is still weak on vapes and power banks. This is an experimental prototype, not a certified safety system."
+      ],
+      "highlights": [
+        "Local ONNX inference on a CPU, with no cloud call",
+        "Hazard-first rules that a clean object in the same photo cannot override",
+        "ESP32 sorting gate with emergency stop and watchdog, simulated in Wokwi",
+        "Inspection history with hash-linked records and CSV export"
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "ONNX Runtime",
+        "OpenCV",
+        "React",
+        "TypeScript",
+        "ESP32"
+      ],
+      "links": {
+        "github": "https://github.com/SanTiwari07/PyroGate",
+        "demo": "https://wokwi.com/projects/481904698586963969",
+        "video": "https://youtu.be/8MiTbeQcet0"
+      },
+      "image": "https://raw.githubusercontent.com/SanTiwari07/PyroGate/main/docs/screenshots/current/analysis.png",
+      "image_alt": "PyroGate inspection screen with a lithium-ion cell detected in a photo",
+      "team": [
+        {
+          "name": "Shambhavi Patil",
+          "github": "https://github.com/Shambhavi500"
+        }
+      ]
+    },
+    {
       "slug": "acoustic-mirror",
       "name": "AcousticMirror",
       "tagline": "AR lens for Snap Spectacles that shows where your speakers' sound bounces off the room",
@@ -302,7 +344,7 @@
       "body": [
         "Sound from a studio monitor reaches your ears twice: straight, and after bouncing off a side wall or the desk. The late copy cancels some frequencies and the mix sounds hollow. Engineers find the bounce point by sliding a mirror along the wall, which needs a second person.",
         "On Spectacles your head is the listening position, so the lens takes the place of that second person. The reflection points are recomputed every frame from where your head is, so the rings move with you as you walk.",
-        "Snap Inc. awarded AcousticMirror third place in November 2026 at Learn AR with SPECS, hosted on Devpost. We were selected from a top-10 shortlist and earned a $500 team prize. This was my fifth hackathon win and my first after 25 consecutive losses.",
+        "Snap Inc. awarded AcousticMirror third place at Learn AR with SPECS (October 2026), hosted on Devpost, from a top-10 shortlist.",
         "All six automated LEAF scenarios passed in Lens Studio Preview. Real-room scanning and on-device testing are next."
       ],
       "highlights": [

@@ -38,18 +38,25 @@ PERSON = {
 
 ACHIEVEMENTS = [
     ("1st place", "TechFiesta '26 · KrishiSahAI",
-     "International hackathon · Agriculture domain · Top of 700+ teams · ₹50,000 grand prize", None),
+     "International hackathon · Agriculture domain · Top of 700+ teams", None),
     ("1st place", "HackVenture 2026 · GramDrishti",
      "National hackathon by Sponfest · Agritech domain", "/projects/gramdrishti/"),
-    ("Runner-up", "Pune Agri International Hackathon · Krishi Prabandh",
-     "National runner-up · ₹15 lakh government grant for development · Presented to the Maharashtra CM", None),
+    ("Runner-up", "Pune Agri Hackathon 2026 · Krishi Prabandh",
+     "AI governance platform for agriculture · Presented to the Maharashtra CM", None),
     ("Top 3", "VOIS Innovation Marathon 2.0 · KrishiSaarthi",
-     "Vodafone Idea Foundation · Top 3 of 630+ teams · ₹2,00,000 cash prize", None),
-    ("3rd place", "Learn AR with SPECS (October 2026) · AcousticMirror",
-     "Snap Inc. · Nov 2026 · $500 team prize · Built with Shambhavi Patil", "/projects/acoustic-mirror/"),
+     "Vodafone Idea Foundation with Edunet Foundation · Top 3 of 600+ teams", None),
+    ("3rd place", "Learn AR with SPECS · AcousticMirror",
+     "Snap Inc. · Oct 2026 · Built with Shambhavi Patil", "/projects/acoustic-mirror/"),
+    ("Honorable mention", "STEM2Connect AI Hackathon 2026 · PyroGate",
+     "Recognition, separate from the placements · Built with Shambhavi Patil", "/projects/pyro-gate/"),
     ("Paper", "Real-Time Pothole Detection Based on Vision-Dominant Sensor Fusion and Dual ESP32 Architecture",
      "Preprint on Zenodo · DOI 10.5281/zenodo.20760578", "/projects/pothole-detection/"),
 ]
+
+# Counted from the list above, so adding an award updates the headline.
+AWARDS = [a for a in ACHIEVEMENTS if a[0] != "Paper"]
+PLACEMENTS = [a for a in AWARDS if a[0] != "Honorable mention"]
+FIRSTS = [a for a in AWARDS if a[0] == "1st place"]
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
@@ -250,8 +257,8 @@ def build_index(data):
       </figure>
     </div>
     <dl class="stats">
-      <div><dt class="mono">TechFiesta '26</dt><dd>International gold</dd></div>
-      <div><dt class="mono">5×</dt><dd>Hackathon podiums</dd></div>
+      <div><dt class="mono">TechFiesta '26</dt><dd>1st place, Agriculture domain</dd></div>
+      <div><dt class="mono">{len(AWARDS)}x</dt><dd>Hackathon Awardee</dd></div>
       <div><dt class="mono">{len(projects)}</dt><dd>Projects documented</dd></div>
       <div><dt class="mono">1</dt><dd>Research preprint</dd></div>
     </dl>
@@ -280,7 +287,8 @@ def build_index(data):
 
 <section id="achievements" class="section">
   <div class="wrap">
-    <div class="section-h"><p class="label mono"><span>03</span> / Recognition</p><h2>Five podiums, two first places.</h2></div>
+    <div class="section-h"><p class="label mono"><span>03</span> / Recognition</p><h2>{len(AWARDS)}x Hackathon Awardee.</h2>
+      <p class="muted">{len(PLACEMENTS)} hackathon placements, {len(FIRSTS)} of them first place, plus an honorable mention at STEM2Connect.</p></div>
     <ul class="awards">{ach}</ul>
   </div>
 </section>
@@ -289,12 +297,12 @@ def build_index(data):
   <div class="wrap about">
     <div>
       <div class="section-h"><p class="label mono"><span>04</span> / About</p><h2>Hi, I'm Sanskar</h2></div>
-      <p>I'm a third-year Electronics and Telecommunication Engineering student at PICT (Pune Institute of Computer
-      Technology) and a Software Engineer Intern at MindstriX Technologies LLP, where I work on LLM integration,
+      <p>I study Electronics and Telecommunication Engineering at PICT (Pune Institute of Computer
+      Technology), class of 2028, and I'm a Software Engineer Intern at MindstriX Technologies LLP, where I work on LLM integration,
       API development and AI R&amp;D.</p>
       <p>I like projects where code meets the physical world: computer vision on embedded hardware, sensor fusion,
       and AI that stays inside deterministic rules so it can be trusted with money, crops or security decisions.</p>
-      <p>Right now I'm building AI-native Android apps that combine the Gemini API with real-world sensor data.
+      <p>I'm most interested in AI that runs close to the hardware, on phones, microcontrollers and cameras.
       I'm open to internships and collaborations, and the fastest way to reach me is
       <a href="https://www.linkedin.com/in/santiwari07" rel="me noopener">LinkedIn</a>, or email me at
       <a href="mailto:sanskartiwari.work07@gmail.com">sanskartiwari.work07@gmail.com</a>.</p>
