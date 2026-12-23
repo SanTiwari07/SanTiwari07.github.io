@@ -157,7 +157,7 @@
       "category": "security",
       "featured": true,
       "year": 2026,
-      "summary": "Arivo (repository: Aviro) is an invariant-governed AI finance controller. It puts deterministic accounting rules around probabilistic AI, so no money moves without authorisation and nothing is auto-matched by mistake.",
+      "summary": "Arivo is an invariant-governed AI finance controller. It puts deterministic accounting rules around probabilistic AI, so no money moves without authorisation and nothing is auto-matched by mistake.",
       "body": [
         "“Know where every rupee went, or know exactly why you don't.” In Arivo, AI investigates, rules verify, controls protect and humans resolve ambiguity.",
         "In the flagship safety scenario, Gemini recommends matching a ₹6,00,000 payment with 97% confidence, and Arivo's Control Gate vetoes the match and holds the money in review because the evidence does not meet the rules."
@@ -174,11 +174,11 @@
         "React"
       ],
       "links": {
-        "github": "https://github.com/SanTiwari07/Aviro",
+        "github": "https://github.com/SanTiwari07/Arivo",
         "demo": "https://aviro-razorpay.vercel.app",
         "video": "https://youtu.be/cCoA_K_DSkM"
       },
-      "image": "https://raw.githubusercontent.com/SanTiwari07/Aviro/main/docs/images/arivo-dashboard.png",
+      "image": "https://raw.githubusercontent.com/SanTiwari07/Arivo/main/docs/images/arivo-dashboard.png",
       "image_alt": "Arivo AI finance controller dashboard"
     },
     {

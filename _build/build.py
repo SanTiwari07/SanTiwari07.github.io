@@ -58,6 +58,8 @@ AWARDS = [a for a in ACHIEVEMENTS if a[0] != "Paper"]
 PLACEMENTS = [a for a in AWARDS if a[0] != "Honorable mention"]
 FIRSTS = [a for a in AWARDS if a[0] == "1st place"]
 
+MOVED = {"parallex": "parallax"}
+
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
          '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&'
@@ -73,6 +75,12 @@ def clip(text, n=155):
 def local(url):
     """Serve images hosted on this site from a root-relative path."""
     return url[len(SITE):] if url.startswith(SITE) else url
+
+
+def thumb(p):
+    """The project's thumbnail, if assets/thumbs has one named after its page."""
+    path = f"assets/thumbs/{p['slug']}.webp"
+    return f"/{path}" if (ROOT / path).exists() else None
 
 
 def person_ld():
@@ -175,8 +183,9 @@ def chips(items):
 
 
 def card(p, cats, n):
-    img = (f'<div class="card-img"><img src="{e(local(p["image"]))}" alt="{e(p.get("image_alt", p["name"]))}" '
-           f'loading="lazy" decoding="async"></div>') if p.get("image") else ""
+    src, alt = (thumb(p), "") if thumb(p) else (local(p.get("image", "")), p.get("image_alt", p["name"]))
+    img = (f'<div class="card-img"><img src="{e(src)}" alt="{e(alt)}" '
+           f'loading="lazy" decoding="async"></div>') if src else ""
     return f"""<article class="card">
   <a class="card-link" href="/projects/{p['slug']}/">
     {img}
@@ -326,8 +335,10 @@ def build_project(p, data, prev, nxt):
     title = f"{name}: {p['tagline']} | Sanskar Tiwari (santiwari07)"
     desc = clip(p["summary"])
     ev = f" · {e(p['event'])}" if p.get("event") else ""
-    img = (f'<figure class="shot"><img src="{e(local(p["image"]))}" alt="{e(p.get("image_alt", name))}" '
-           f'decoding="async"></figure>') if p.get("image") else ""
+    # a real screenshot says more on the project's own page; the thumbnail stands in when there isn't one
+    src, alt = (local(p["image"]), p.get("image_alt", name)) if p.get("image") else (thumb(p), "")
+    img = (f'<figure class="shot"><img src="{e(src)}" alt="{e(alt)}" '
+           f'decoding="async"></figure>') if src else ""
     paras = "".join(f"<p>{e(t)}</p>" for t in p.get("body", []))
     hl = "".join(f"<li>{e(t)}</li>" for t in p.get("highlights", []))
     related = [q for q in data["projects"] if q["category"] == p["category"] and q is not p][:3]
@@ -402,6 +413,19 @@ def build_project(p, data, prev, nxt):
     (d / "index.html").write_text(out, encoding="utf8")
 
 
+def build_moved():
+    """Pages whose repo was renamed: send the old address to the new one."""
+    for old, new in MOVED.items():
+        d = ROOT / "projects" / old
+        if d.exists() or not (ROOT / "projects" / new).exists():
+            continue
+        d.mkdir()
+        to = f"{SITE}/projects/{new}/"
+        (d / "index.html").write_text(
+            f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{to}">'
+            f'<meta http-equiv="refresh" content="0; url={to}"><a href="{to}">This page has moved</a></html>\n', encoding="utf8")
+
+
 def build_404():
     body = """<main id="main" class="project"><div class="wrap narrow">
 <p class="eyebrow mono">404</p><h1>Page not found</h1>
@@ -440,6 +464,7 @@ def main():
     build_index(data)
     for i, p in enumerate(projects):
         build_project(p, data, projects[i - 1], projects[(i + 1) % len(projects)])
+    build_moved()
     build_404()
     build_sitemap(data)
     print(f"Built index + {len(projects)} project pages")

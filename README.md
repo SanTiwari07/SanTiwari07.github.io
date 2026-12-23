@@ -23,5 +23,7 @@ screenshot in the README). It shows up by the next morning, or straight away if 
   To polish an automatic page, copy its entry from `_build/auto.json` into `projects.json` and edit it.
 - Add a repo name to `"ignore"` in `projects.json` to keep it off the site.
 - Set `"featured": true` on a project to show it as a card at the top of the home page.
+- A project's thumbnail is `assets/thumbs/<page name>.webp` (960×600), used on its home page card and on its own
+  page when it has no screenshot.
 
 Local build: `python _build/sync.py` then `python _build/build.py` (Python 3.8+, no packages needed).
