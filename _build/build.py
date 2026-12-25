@@ -91,7 +91,7 @@ def person_ld():
         "alternateName": ["santiwari07", "SanTiwari07", "sanskarmakesstuff"],
         "url": f"{SITE}/",
         "image": f"{SITE}/assets/og.png",
-        "jobTitle": "Software Engineer Intern",
+        "jobTitle": "Partner & Associate",
         "description": "Electronics and Telecommunication Engineering student at PICT, Pune, building AI, "
                        "computer vision and embedded systems.",
         "worksFor": {"@type": "Organization", "name": "MindstriX Technologies LLP"},
@@ -239,7 +239,7 @@ def build_index(data):
                "name": "Sanskar Tiwari (santiwari07)"}
 
     title = "Sanskar Tiwari (santiwari07) · AI, Computer Vision & Embedded Systems Projects"
-    desc = ("Sanskar Tiwari (santiwari07) is an ENTC student at PICT Pune and LLM intern at MindstriX. "
+    desc = ("Sanskar Tiwari (santiwari07) is an ENTC student at PICT Pune and Partner & Associate at MindstriX. "
             f"{len(projects)} projects: Sudarshan malware sandbox, NarraReel, YOLOv8 pothole detection and more.")
     body = f"""<main id="main">
 <section class="hero">
@@ -248,7 +248,7 @@ def build_index(data):
   <div class="wrap">
     <div class="hero-grid">
       <div class="hero-text">
-        <p class="eyebrow mono">Software Engineer Intern · AI, computer vision &amp; embedded systems</p>
+        <p class="eyebrow mono">Partner &amp; Associate at MindstriX · AI, computer vision &amp; embedded systems</p>
         <h1><span>Sanskar</span> <span>Tiwari</span></h1>
         <p class="aka mono">aka <strong>santiwari07</strong> · sanskarmakesstuff</p>
         <p class="lede">I build systems that combine software, hardware and machine learning: a YOLOv8 and dual-ESP32 pothole rig,
@@ -307,7 +307,7 @@ def build_index(data):
     <div>
       <div class="section-h"><p class="label mono"><span>04</span> / About</p><h2>Hi, I'm Sanskar</h2></div>
       <p>I study Electronics and Telecommunication Engineering at PICT (Pune Institute of Computer
-      Technology), class of 2028, and I'm a Software Engineer Intern at MindstriX Technologies LLP, where I work on LLM integration,
+      Technology), class of 2028, and I'm a Partner &amp; Associate at MindstriX Technologies LLP, where I work on LLM integration,
       API development and AI R&amp;D.</p>
       <p>I like projects where code meets the physical world: computer vision on embedded hardware, sensor fusion,
       and AI that stays inside deterministic rules so it can be trusted with money, crops or security decisions.</p>
@@ -392,7 +392,7 @@ def build_project(p, data, prev, nxt):
     <span class="logo-mark" aria-hidden="true">ST</span>
     <div>
       <p><strong>Sanskar Tiwari</strong> <span class="mono muted">santiwari07</span></p>
-      <p class="muted">ENTC student at PICT Pune and Software Engineer Intern at MindstriX. I build AI, computer vision and embedded systems.</p>
+      <p class="muted">ENTC student at PICT Pune and Partner &amp; Associate at MindstriX. I build AI, computer vision and embedded systems.</p>
       <p class="small"><a href="/">All projects</a> · <a href="https://github.com/SanTiwari07" rel="me noopener">GitHub</a> · <a href="https://www.linkedin.com/in/santiwari07" rel="me noopener">LinkedIn</a></p>
     </div>
   </aside>
