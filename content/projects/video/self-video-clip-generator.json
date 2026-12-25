@@ -1,0 +1,25 @@
+{
+  "name": "Video Clip Generator",
+  "tagline": "Automatically cut Reels and Shorts out of long YouTube videos",
+  "started": "2025-12-19",
+  "color": "#602023",
+  "summary": "An AI tool that automatically extracts and generates Reels and Shorts from long-form YouTube videos using a fully Python-based pipeline.",
+  "body": [
+    "It downloads the video, reads YouTube’s “most replayed” data to find the strongest moments, transcribes them with Whisper and burns in captions."
+  ],
+  "highlights": [
+    "Picks clips from the “most replayed” heatmap",
+    "Captions transcribed with Whisper",
+    "Streamlit interface with a ZIP download"
+  ],
+  "stack": [
+    "Python",
+    "Whisper",
+    "MoviePy",
+    "FFmpeg",
+    "Streamlit"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/SelfVideoClipGenerator"
+  }
+}

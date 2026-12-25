@@ -1,0 +1,31 @@
+{
+  "name": "Plant Disease Detector",
+  "tagline": "Leaf-image plant disease detection with EfficientNetB3 and Streamlit",
+  "started": "2026-04-03",
+  "color": "#553521",
+  "summary": "A deep learning system that detects plant diseases from leaf images using EfficientNetB3 and transfer learning, with an interactive Streamlit web interface.",
+  "body": [
+    "Upload a photo of a leaf and the model names the disease. It was trained on 40,238 images across 59 classes, covering crops such as tomato, wheat, sugarcane and soybean."
+  ],
+  "highlights": [
+    "59 plant and disease classes",
+    "EfficientNetB3 with transfer learning",
+    "Balanced dataset of about 700 images per class",
+    "Streamlit web app for uploading photos"
+  ],
+  "stack": [
+    "Python",
+    "TensorFlow",
+    "EfficientNetB3",
+    "Streamlit"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PlantDiseaseDetector"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/PlantDiseaseDetector/main/image.png",
+    "alt": "Training history of the EfficientNetB3 model: accuracy and loss for each epoch",
+    "width": 1390,
+    "height": 495
+  }
+}

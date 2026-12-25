@@ -1,0 +1,44 @@
+{
+  "name": "PyroGate",
+  "tagline": "Spots battery hazards in recycling before they reach the compactor",
+  "started": "2026-11-28",
+  "color": "#26352d",
+  "summary": "PyroGate inspects a photo of waste at the intake, looks for lithium-ion batteries with a local detection model, and lets fixed safety rules decide whether the item is quarantined or held.",
+  "body": [
+    "A discarded lithium-ion cell can look like ordinary dry recycling, and crushing one in a compactor can start a fire. PyroGate puts a check before compaction, when a visible hazard can still be set aside.",
+    "The model never drives the gate directly. Live uploads can only be quarantined or held, and every inspection is saved with its reason and the controller's receipt.",
+    "In internal tests the detector located 87.78% of hazards, with a P95 inference time of 22.8 ms on a CPU. It is still weak on vapes and power banks. This is an experimental prototype, not a certified safety system."
+  ],
+  "highlights": [
+    "Local ONNX inference on a CPU, with no cloud call",
+    "Hazard-first rules that a clean object in the same photo cannot override",
+    "ESP32 sorting gate with emergency stop and watchdog, simulated in Wokwi",
+    "Inspection history with hash-linked records and CSV export"
+  ],
+  "stack": [
+    "Python",
+    "FastAPI",
+    "ONNX Runtime",
+    "OpenCV",
+    "React",
+    "TypeScript",
+    "ESP32"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PyroGate",
+    "simulation": "https://wokwi.com/projects/481904698586963969",
+    "video": "https://youtu.be/8MiTbeQcet0"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/PyroGate/main/docs/screenshots/current/analysis.png",
+    "alt": "PyroGate inspection screen with a lithium-ion cell detected in a photo",
+    "width": 1440,
+    "height": 900
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "UniFit Health",
+  "tagline": "AI wellness app for college students powered by Gemini multimodal AI",
+  "started": "2025-12-10",
+  "color": "#1a5263",
+  "summary": "UniFit Health is an AI-powered health and wellness tracker for college students that combines water tracking, calorie counting, steps, gym logging, posture analysis and personalised insights.",
+  "body": [
+    "It uses Gemini multimodal AI to analyse food photos, posture images and daily activity, and turns them into clear recommendations."
+  ],
+  "highlights": [
+    "MealScan: calories, macros and advice from a food photo",
+    "PainScan: posture and muscle-strain analysis from a photo",
+    "HydraAI hydration tracking that adapts to activity",
+    "Google sign-in and a personalised plan at onboarding"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Tailwind CSS",
+    "Gemini",
+    "Firebase"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/UniFitHealth",
+    "demo": "https://unifit-health.vercel.app",
+    "video": "https://youtu.be/z8RV4mwszMc"
+  }
+}

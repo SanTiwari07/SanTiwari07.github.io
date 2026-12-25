@@ -1,0 +1,34 @@
+{
+  "name": "RetroVault",
+  "tagline": "Turns a spare Android phone into an offline game console",
+  "started": "2026-12-06",
+  "color": "#2b2a51",
+  "summary": "RetroVault puts 250 open-licensed games across 10 platforms on a spare Android phone, with no root needed. Play on the touchscreen, or plug it into a Windows PC and play on your monitor.",
+  "body": [
+    "A friend can scan a QR code and use their own phone as the second controller over Wi-Fi.",
+    "It started with a question: could the spare phone in my drawer bring back the menus of childhood 999-in-1 cartridges?"
+  ],
+  "highlights": [
+    "All 250 games booted on a Redmi Note 10 Pro Max running Android 13",
+    "PhonePad has four controller slots, with 4 to 6 ms average round trips in tests",
+    "Works offline after installation",
+    "Import your own ROM library"
+  ],
+  "stack": [
+    "Kotlin",
+    "Android",
+    "Libretro",
+    "Python",
+    "scrcpy"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/RetroVault",
+    "download": "https://github.com/SanTiwari07/RetroVault/releases/tag/v0.3.0"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/RetroVault/main/assets/readme-cover.png",
+    "alt": "RetroVault running Nova the Squirrel on an Android phone",
+    "width": 1200,
+    "height": 410
+  }
+}

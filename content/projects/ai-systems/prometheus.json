@@ -1,0 +1,42 @@
+{
+  "name": "Prometheus",
+  "tagline": "Execution intelligence for data centre engineering, procurement and construction",
+  "started": "2026-07-19",
+  "color": "#382018",
+  "summary": "Prometheus brings project documents, supply-chain information and decisions into a workspace where teams can review delivery risks and the evidence behind them.",
+  "body": [
+    "I contributed the overview dashboard, interactive knowledge graph and retrieval workflow for specification findings."
+  ],
+  "highlights": [
+    "Surfaces delivery risks and pending decisions in one project overview",
+    "Combines knowledge graph queries and document retrieval to ground findings in evidence",
+    "Keeps decision approval with the project team"
+  ],
+  "stack": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Gemini",
+    "Graph RAG"
+  ],
+  "links": {
+    "github": "https://github.com/sruj08/prometheus",
+    "video": "https://youtu.be/8Bd3-mt54Qo"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Prometheus/main/public/media/media__1784655638104.png",
+    "alt": "Prometheus supply-chain console showing live equipment shipments and their risks",
+    "width": 1024,
+    "height": 682
+  },
+  "team": [
+    {
+      "name": "Srujan Satav",
+      "github": "https://github.com/sruj08"
+    },
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

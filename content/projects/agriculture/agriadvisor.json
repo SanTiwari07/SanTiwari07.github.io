@@ -1,0 +1,25 @@
+{
+  "name": "AgriAdvisor",
+  "tagline": "Reinforcement learning environment for safe crop pest and disease advice",
+  "started": "2026-04-11",
+  "color": "#4c551b",
+  "summary": "AgriAdvisor is an OpenEnv-compatible reinforcement learning environment where AI agents learn to give safe, practical pest and disease advisories grounded in the realities of Indian smallholder farming.",
+  "body": [
+    "The agent reads a field report with the crop, region, weather and symptoms, then has to recommend a treatment and justify it. Recommending a banned chemical scores zero for safety, however good the reasoning.",
+    "Episodes come from a synthetic dataset of 10,000 cases covering 7 crops and 57 pests."
+  ],
+  "highlights": [
+    "Three difficulty levels, from one clear symptom to tight budgets and restricted chemicals",
+    "Fixed checks grade correctness and safety, and a separate model call grades the reasoning",
+    "Works with OpenEnv for training and evaluating agents"
+  ],
+  "stack": [
+    "Python",
+    "Reinforcement learning",
+    "OpenEnv",
+    "Docker"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/AgriAdvisor"
+  }
+}

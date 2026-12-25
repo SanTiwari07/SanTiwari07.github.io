@@ -1,0 +1,31 @@
+{
+  "name": "Smart Pot",
+  "tagline": "ESP32 plant monitor for temperature, humidity and soil moisture",
+  "started": "2025-08-21",
+  "color": "#1e4962",
+  "summary": "A smart plant monitoring system using an ESP32 with DHT22 and soil moisture sensors to track temperature, humidity and soil moisture in real time.",
+  "body": [
+    "An LCD shows the live readings, and a buzzer sounds when a value leaves its safe range. You can try the full circuit in a Wokwi simulation without any hardware."
+  ],
+  "highlights": [
+    "Live temperature, humidity and soil moisture on a 16×2 LCD",
+    "Buzzer alert when conditions are out of range",
+    "Runs in a Wokwi simulation"
+  ],
+  "stack": [
+    "C++",
+    "ESP32",
+    "DHT22",
+    "Wokwi"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/SmartPot",
+    "simulation": "https://wokwi.com/projects/439905054035220481"
+  },
+  "image": {
+    "src": "https://github.com/user-attachments/assets/2c804661-e4b6-4ef5-bf70-297aa0ff94a7",
+    "alt": "Smart Pot circuit in Wokwi: ESP32, DHT22, soil sensor, LCD and buzzer",
+    "width": 634,
+    "height": 717
+  }
+}

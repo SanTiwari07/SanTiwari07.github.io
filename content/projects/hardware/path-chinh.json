@@ -1,0 +1,45 @@
+{
+  "name": "PathChinh",
+  "tagline": "Finds dangerous road spots from the riders who steer around them",
+  "started": "2026-12-25",
+  "color": "#683e1f",
+  "summary": "PathChinh looks for places where many two-wheeler riders suddenly move aside, compared with how the same riders behave elsewhere, and asks an engineer to go and look. It works before anyone has to be hurt there.",
+  "body": [
+    "Pothole detectors wait for a wheel to hit something. PathChinh looks for the riders who avoided it. A rider who weaves everywhere does not count against a place; only a change from their own riding does.",
+    "Tracks come from a camera or drone, or from a small ESP32 box on the bike that feels a sideways move of 60 cm or more. A person always decides: only a hazard an engineer has confirmed is sent to riders.",
+    "The board has been designed but not manufactured yet, and the node has not been on a moving bike. On real traffic from 2,546 motorcycles nothing was flagged, and no hazard labels exist to check that against."
+  ],
+  "highlights": [
+    "Found the right section in 286 of 300 runs when 1 m dodges by 15% of riders were planted in real traffic tracks",
+    "Wrongly flagged 2 of 60 simulated roads with nothing wrong, where plain swerve counting flagged all 60",
+    "98 × 62 mm rider-node PCB designed in KiCad, with parts costing about ₹1,035",
+    "Review page for engineers, plus firmware that runs in a Wokwi simulation",
+    "No machine learning model: the analysis is statistics written in Rust"
+  ],
+  "stack": [
+    "Rust",
+    "ESP32",
+    "MPU6050",
+    "GPS",
+    "KiCad",
+    "React"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PathChinh",
+    "demo": "https://path-chinh.vercel.app",
+    "simulation": "https://wokwi.com/projects/484359004953500673",
+    "video": "https://youtu.be/xvmOzI2lL3U"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/PathChinh/main/docs/images/review-road.png",
+    "alt": "PathChinh review page asking an engineer to visit zone 3, where every rider moved aside",
+    "width": 1366,
+    "height": 880
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

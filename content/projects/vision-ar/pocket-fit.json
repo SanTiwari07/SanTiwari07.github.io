@@ -1,0 +1,43 @@
+{
+  "name": "PocketFit",
+  "tagline": "Checks from one photo whether a garment is likely to fit",
+  "started": "2026-12-21",
+  "color": "#184a3b",
+  "summary": "PocketFit answers two questions about clothes you cannot try on: will it look good, and will it fit? A try-on picture answers the first, and a real measurement from a photo beside an A4 sheet answers the second.",
+  "body": [
+    "Lay the garment flat next to a sheet of A4 and take a photo. A scanner written in Rust finds the sheet, corrects the angle, traces the garment and gives its measurements with an error margin. The app then compares them with your own chest measurement or a shirt you already own.",
+    "Try-on pictures come from the Clothsy API. The server compares each one with the original and holds it back if other clothing changed.",
+    "So far it has been tested on simulated photos, not on real garments with a tape."
+  ],
+  "highlights": [
+    "Average error of 0.90 cm when it returned a number, on 72 simulated chest measurements; 27 gave no reading",
+    "Gave no measurement for all 30 test photos with an unusable reference",
+    "Says when a fit is too close to call",
+    "No account: your profile and closet stay in the browser"
+  ],
+  "stack": [
+    "Rust",
+    "React",
+    "TypeScript",
+    "SQLite",
+    "Clothsy API",
+    "Docker"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PocketFit",
+    "demo": "https://pocketfit.up.railway.app",
+    "video": "https://youtu.be/HqDnehRjBTg"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/PocketFit/main/docs/media/screens.jpg",
+    "alt": "Five PocketFit phone screens: home, capture, fit, closet and compare",
+    "width": 1800,
+    "height": 900
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

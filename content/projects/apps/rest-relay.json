@@ -1,0 +1,40 @@
+{
+  "name": "RestRelay",
+  "tagline": "Tells older people if they can sit down often enough, there and back",
+  "started": "2026-12-24",
+  "status": "Simulation",
+  "color": "#154837",
+  "summary": "RestRelay plans a walk for someone who needs to rest along the way. It checks both directions, each at its own time, against seats that a person has confirmed.",
+  "body": [
+    "A bakery offers a chair until 11. The walk to the pharmacy at 10 is fine, but by 11:30 the way home has 220 metres with nowhere to sit. RestRelay catches that, and suggests a time that works.",
+    "This is a simulation: the streets, shops and distances are made up, and no older person has tested it yet."
+  ],
+  "highlights": [
+    "Six questions, one on each page, then a yes or a not yet",
+    "Text from 20 px, large buttons and a “Read it to me” option",
+    "Shops can offer a seat, and a coordinator approves each one by hand",
+    "Reports the longest stretch without a seat, never an average"
+  ],
+  "stack": [
+    "Rust",
+    "TypeScript",
+    "React",
+    "SQLite"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/RestRelay",
+    "demo": "https://restrelay.vercel.app"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/RestRelay/main/docs/images/home.png",
+    "alt": "RestRelay home page: know where you can sit down, on the way there and back",
+    "width": 1920,
+    "height": 1290
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

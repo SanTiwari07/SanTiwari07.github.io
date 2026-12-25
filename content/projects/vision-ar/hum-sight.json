@@ -1,0 +1,42 @@
+{
+  "name": "HumSight",
+  "tagline": "Vibration inspection from any camera, with agentic vision that removes camera shake first",
+  "started": "2026-10-24",
+  "color": "#343040",
+  "summary": "HumSight turns a slow-motion phone video into a vibration check. OpenCV 5 measures sub-pixel motion in every patch of the frame, and an agent chooses the next measurement, separating camera shake from a real machine fault before it gives a verdict.",
+  "body": [
+    "Most pumps, fans and compressors in a plant have no vibration sensor. A technician can film one at 240 fps, but a hand-held phone sways far more than the fault moves the image, so a plain motion-magnification pipeline magnifies the shake and reports it as the fault.",
+    "HumSight gives a diagnosis instead of a wobbling video: Alarm, Normal or Inconclusive, the numbers behind it, a magnified view of only the faulty region in only its frequency band, and a work order. The whole OpenCV pipeline and the agent run in one AWS Lambda call."
+  ],
+  "highlights": [
+    "Phase correlation and an FFT turn every patch of the video into a virtual vibration sensor",
+    "Camera shake is measured on the background, removed and named in the report",
+    "Right on 12 of 12 test clips, against 5 of 12 for a fixed magnification pipeline",
+    "The language model never invents a number: a guard checks every number in its summary against the measurements",
+    "Answers Inconclusive, with what to change, when aliasing, flicker or low texture make a result untrustworthy"
+  ],
+  "stack": [
+    "Python",
+    "OpenCV 5",
+    "NumPy",
+    "Gemini",
+    "AWS Lambda"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/HumSight",
+    "demo": "https://santiwari07.github.io/HumSight/",
+    "video": "https://youtu.be/VsnxVrgh-zU"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/HumSight/main/docs/brand/banner.jpg",
+    "alt": "HumSight case card: localized vibration at 22.7 Hz on a washing machine drum, camera shake removed",
+    "width": 2560,
+    "height": 840
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

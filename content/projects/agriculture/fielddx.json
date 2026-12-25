@@ -1,0 +1,40 @@
+{
+  "name": "FieldDx",
+  "tagline": "AI crop diagnostics that tell field officers which farms to visit first",
+  "started": "2026-10-13",
+  "color": "#15393d",
+  "summary": "FieldDx uses satellite imagery to identify crop health changes, evaluate likely causes, rule out alternatives and recommend the most cost-effective field check to verify the diagnosis.",
+  "body": [
+    "A field officer in Nashik's grape and onion belt might see 68 fields that lost green in three weeks, with time to visit perhaps fifteen. Some of that red is a hazy satellite pass, some is a harvest on schedule, and many are one neighbourhood-wide dry spell. Somewhere in there is the plot where disease is actually spreading.",
+    "FieldDx triages those alerts so the officer's day goes to the farms that need it."
+  ],
+  "highlights": [
+    "In the Niphad demo area, 42 of 68 alerts were explained without a visit",
+    "Weighs likely causes and rules out cloud, harvest and regional weather, citing the evidence for each",
+    "Recommends the cheapest field check that confirms the diagnosis",
+    "Designed India-first for smallholder farms"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "Sentinel-2",
+    "Gemini"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/FieldDX",
+    "demo": "https://field-dx.vercel.app",
+    "video": "https://youtu.be/LRmjZv-JO-s"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/FieldDX/main/docs/screenshots/04-fields-map.jpg",
+    "alt": "FieldDx map of monitored fields",
+    "width": 1600,
+    "height": 1000
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

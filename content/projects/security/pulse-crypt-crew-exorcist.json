@@ -1,0 +1,39 @@
+{
+  "name": "PulseCrypt Crew Exorcist",
+  "tagline": "Command-line tool and MCP server that swaps risky npm packages, one reviewable diff at a time",
+  "started": "2026-12-04",
+  "color": "#612d15",
+  "summary": "The companion to PulseCrypt. It takes an exported manifest, drafts the code changes needed to drop a risky package, and shows them as a diff. Nothing is written to disk unless you ask.",
+  "body": [
+    "It rewrites only patterns it has a recipe for: request to native fetch, moment to Day.js, and lodash helpers to built-in JavaScript. Any other package gets a checklist for a manual review.",
+    "It will not run untrusted packages directly on your machine, and it says so when container isolation is not available."
+  ],
+  "highlights": [
+    "Dry run by default, and --apply writes the changes",
+    "Works as a CLI and as a stdio MCP server",
+    "Validates every manifest before it reads a file",
+    "JSON output for scripts"
+  ],
+  "stack": [
+    "TypeScript",
+    "Node.js",
+    "MCP",
+    "Zod",
+    "Docker"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PulseCrypt-Crew-Exorcist"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/PulseCrypt-Crew-Exorcist/main/docs/screenshots/cli-exorcise-report.png",
+    "alt": "Terminal report with a proposed migration diff",
+    "width": 1280,
+    "height": 2030
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "result": "1st place",
+    "event": "TechFiesta '26",
+    "entry": "KrishiSahAI",
+    "detail": "International hackathon, Agriculture domain. Top of 700+ teams."
+  },
+  {
+    "result": "1st place",
+    "event": "HackVenture 2026",
+    "entry": "GramDrishti",
+    "detail": "National hackathon by Sponfest, Agritech domain.",
+    "project": "gramdrishti"
+  },
+  {
+    "result": "Runner-up",
+    "event": "Pune Agri Hackathon 2026",
+    "entry": "Krishi Prabandh",
+    "detail": "AI governance platform for agriculture, presented to the Chief Minister of Maharashtra."
+  },
+  {
+    "result": "Top 3",
+    "event": "VOIS Innovation Marathon 2.0",
+    "entry": "KrishiSaarthi",
+    "detail": "Vodafone Idea Foundation with Edunet Foundation. Top 3 of 600+ teams."
+  },
+  {
+    "result": "3rd place",
+    "event": "Learn AR with SPECS",
+    "entry": "AcousticMirror",
+    "detail": "International hackathon by Snap Inc., October 2026. $500 team prize, built with Shambhavi Patil.",
+    "project": "acoustic-mirror"
+  },
+  {
+    "result": "Honorable mention",
+    "event": "STEM2Connect AI Hackathon 2026",
+    "entry": "PyroGate",
+    "detail": "A recognition, separate from the placements. Built with Shambhavi Patil.",
+    "project": "pyro-gate"
+  }
+]

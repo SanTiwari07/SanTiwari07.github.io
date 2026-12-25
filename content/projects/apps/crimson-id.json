@@ -1,0 +1,31 @@
+{
+  "name": "CrimsonID",
+  "tagline": "My NFC visiting card: one tap opens my whole profile",
+  "started": "2026-11-27",
+  "color": "#6e1823",
+  "summary": "CrimsonID is a digital visiting card that opens from an NFC tap or a QR code, with links to my profiles, projects and email.",
+  "body": [
+    "One profile file builds the whole card: the page, a downloadable contact file and the QR codes. There is no framework, and every link works without JavaScript."
+  ],
+  "highlights": [
+    "Opens from an NFC tag or a QR code",
+    "Built for phones first",
+    "Self-hosted fonts and icons"
+  ],
+  "stack": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "NFC"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/CrimsonID",
+    "demo": "https://crimsonid.vercel.app"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/CrimsonID/main/screenshots/desktop.png",
+    "alt": "CrimsonID visiting card on a desktop screen",
+    "width": 1440,
+    "height": 900
+  }
+}

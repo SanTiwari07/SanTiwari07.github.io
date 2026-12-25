@@ -1,0 +1,44 @@
+{
+  "name": "Kounter",
+  "tagline": "Offline-first shop-audit concept for India's small shops, built for the iQOO 15",
+  "started": "2026-09-27",
+  "status": "Concept",
+  "color": "#3c481b",
+  "summary": "Kounter (हर माल गिना हुआ, every item counted) is an offline-first shop-audit concept that turns the iQOO 15's sensors into a delivery counter, expiry gate, freezer remote and Hindi voice assistant for small shops.",
+  "body": [
+    "Existing apps record what the shopkeeper types. Kounter is designed to check what actually arrives and leaves the shop: count a delivery from one photo, match it against the bill, and block expired items at the till.",
+    "The repository holds a showcase website, a clickable app prototype and the engineering specification. The camera, voice and sensor features are designed but not built."
+  ],
+  "highlights": [
+    "Designed around one phone: delivery counting, expiry checks and freezer control",
+    "Clickable prototype in English and Hindi",
+    "Showcase site with a scroll-driven 3D phone"
+  ],
+  "stack": [
+    "Three.js",
+    "GSAP",
+    "JavaScript",
+    "Android (planned)"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Kounter",
+    "demo": "https://kounter-web.vercel.app/",
+    "video": "https://youtu.be/bhZUp7-c6PU"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Kounter/main/assets/screenshots/site_hero.png",
+    "alt": "Kounter showcase website hero",
+    "width": 1600,
+    "height": 900
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    },
+    {
+      "name": "Kanishka Salgude",
+      "github": "https://github.com/kanishkasalgude"
+    }
+  ]
+}

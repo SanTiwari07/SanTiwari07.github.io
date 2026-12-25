@@ -1,0 +1,32 @@
+{
+  "name": "Smart Dustbin",
+  "tagline": "Dustbin that sorts wet and dry waste automatically",
+  "started": "2025-05-19",
+  "color": "#3e5529",
+  "summary": "A smart garbage dustbin that automatically detects and classifies waste as wet or dry using a soil moisture sensor and an ultrasonic sensor.",
+  "body": [
+    "The ultrasonic sensor notices when waste arrives, the moisture sensor decides whether it is wet or dry, and a servo opens the right bin."
+  ],
+  "highlights": [
+    "Sorts wet and dry waste automatically",
+    "A servo motor for each bin lid",
+    "Simulated in Tinkercad before the hardware was built"
+  ],
+  "stack": [
+    "C++",
+    "Arduino UNO",
+    "HC-SR04",
+    "Soil moisture sensor",
+    "Servo"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/SmartDustBin"
+  },
+  "image": {
+    "src": "https://github.com/user-attachments/assets/6f0ff1cf-38b4-43f3-b48d-8c711e768b04",
+    "alt": "The smart dustbin with its Arduino wiring on the front",
+    "width": 960,
+    "height": 1280
+  },
+  "team_note": "a team of eight"
+}

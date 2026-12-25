@@ -1,0 +1,41 @@
+{
+  "name": "DateLine",
+  "tagline": "A Jira app that catches clashing dates before a launch is announced",
+  "started": "2026-12-22",
+  "color": "#2f2e79",
+  "summary": "DateLine reads the Jira issues and Confluence pages each team keeps, lines up what they say about a launch, and shows where they disagree, before the announcement goes out.",
+  "body": [
+    "Operations says 22 January, Marketing says the 15th, and Legal has not signed. Nobody is wrong about their own work, but the records have drifted apart. DateLine answers with “hold” and shows the sentence behind each reason.",
+    "Eight fixed rules do the comparing. There is no language model in the app, so the same records always give the same answer."
+  ],
+  "highlights": [
+    "Every finding links back to the sentence it came from",
+    "What-if lab: try another date and see who would agree",
+    "Creates one Jira issue for the person who can fix the record",
+    "A finding closes only after the sources are read again and the conflict is gone",
+    "Runs entirely on Atlassian Forge and calls no outside service"
+  ],
+  "stack": [
+    "TypeScript",
+    "Atlassian Forge",
+    "React",
+    "Jira API",
+    "Confluence API"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/DateLine",
+    "video": "https://youtu.be/VDt0gFGrDPU"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/DateLine/main/docs/images/screens/live-overview.webp",
+    "alt": "DateLine inside Jira, asking whether the announcement can be sent today",
+    "width": 2200,
+    "height": 1238
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Gemma 4 Coding Agent",
+  "tagline": "A coding agent that reads a Python issue and submits a tested patch",
+  "started": "2026-11-06",
+  "color": "#1d3c7d",
+  "summary": "Team Chanakya’s entry for the Gemma 4 Developer Agent Competition on Kaggle: an agent that takes a Python issue, finds the relevant code, edits it and submits a tested patch. It finished 921st of 7,142 teams.",
+  "body": [
+    "The best run used one quantized Gemma 4 31B model, six tools and a budget of 28 tool calls per issue. It read the exact lines it planned to change, tried a targeted edit and ran a test for the behaviour named in the issue.",
+    "The repository keeps all 19 submissions with their scores, prompts and notes on what failed. This was our first Kaggle hackathon."
+  ],
+  "highlights": [
+    "Final rank 921 of 7,142, with a private score of 0.17",
+    "Best public score of 0.20",
+    "All 19 submitted archives checked byte for byte against Kaggle",
+    "Notes comparing single-agent and multi-agent designs"
+  ],
+  "stack": [
+    "Python",
+    "Gemma 4",
+    "Jupyter",
+    "Kaggle"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Gemma4DeveloperAgentCompetition"
+  }
+}

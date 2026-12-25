@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "skeleton-detection",
+    "name": "Skeleton Detection",
+    "tagline": "Follows your joints live from a webcam",
+    "language": "JavaScript",
+    "started": "2026-01-05",
+    "github": "https://github.com/SanTiwari07/SkeletonDetection",
+    "demo": "https://santiwari07.github.io/SkeletonDetection/"
+  },
+  {
+    "slug": "taskora",
+    "name": "Taskora",
+    "tagline": "Kanban task board with drag and drop and PDF export",
+    "language": "TypeScript",
+    "started": "2025-12-08",
+    "github": "https://github.com/SanTiwari07/PICBToDoList",
+    "demo": "https://taskora-indol.vercel.app"
+  },
+  {
+    "slug": "stockitup",
+    "name": "StockItUp",
+    "tagline": "Stock tracker in plain HTML, CSS and JavaScript",
+    "language": "JavaScript",
+    "started": "2025-07-26",
+    "github": "https://github.com/SanTiwari07/CodeZeroStockItUp",
+    "demo": "https://santiwari07.github.io/CodeZeroStockItUp/"
+  },
+  {
+    "slug": "resistor-color-code",
+    "name": "Resistor Color Code",
+    "tagline": "Pick the bands on a resistor and read its value",
+    "language": "HTML",
+    "started": "2025-08-08",
+    "github": "https://github.com/SanTiwari07/ResistorColorCode",
+    "demo": "https://santiwari07.github.io/ResistorColorCode/"
+  },
+  {
+    "slug": "mini-games",
+    "name": "C++ Mini Games",
+    "tagline": "Four small number and logic games",
+    "language": "C++",
+    "started": "2025-05-06",
+    "github": "https://github.com/SanTiwari07/OOPMiniProject",
+    "demo": "https://santiwari07.github.io/OOPMiniProject/"
+  },
+  {
+    "slug": "leetcode-solutions",
+    "name": "LeetCode Solutions",
+    "tagline": "Every problem I attempt, filed by topic",
+    "language": "C++",
+    "started": "2026-10-19",
+    "github": "https://github.com/SanTiwari07/LeetCodeSolved"
+  },
+  {
+    "slug": "embedded-lab",
+    "name": "Embedded Processor Lab",
+    "tagline": "Commented C and C++ programs for the lab course",
+    "language": "C",
+    "started": "2026-09-21",
+    "github": "https://github.com/SanTiwari07/EP"
+  },
+  {
+    "slug": "music-loader",
+    "name": "Music Loader",
+    "tagline": "Saves songs from Spotify and YouTube links",
+    "language": "Python",
+    "started": "2025-12-18",
+    "github": "https://github.com/SanTiwari07/Musicloader"
+  },
+  {
+    "slug": "gpa-calculator",
+    "name": "Semester 2 GPA Calculator",
+    "tagline": "Type in your marks and get your SGPA",
+    "language": "C++",
+    "started": "2025-06-15",
+    "github": "https://github.com/SanTiwari07/GPACalculatorSEM2",
+    "demo": "https://santiwari07.github.io/GPACalculatorSEM2/"
+  },
+  {
+    "slug": "cgpa-calculator",
+    "name": "PICT CGPA Calculator",
+    "tagline": "Turns marks and attendance into a CGPA estimate",
+    "language": "C++",
+    "started": "2025-01-21",
+    "github": "https://github.com/SanTiwari07/CGPACalculatorOfPICT"
+  },
+  {
+    "slug": "eigenvalue-finder",
+    "name": "2×2 Eigenvalue Finder",
+    "tagline": "Determinant, eigenvalues and eigenvectors",
+    "language": "C++",
+    "started": "2025-01-25",
+    "github": "https://github.com/SanTiwari07/2X2EigenValueFinder"
+  },
+  {
+    "slug": "password-generator",
+    "name": "Password Generator",
+    "tagline": "Shuffles a password from the mix you pick",
+    "language": "C++",
+    "started": "2025-01-26",
+    "github": "https://github.com/SanTiwari07/SimpleRandomPasswordGenerator"
+  },
+  {
+    "slug": "number-to-words",
+    "name": "Number to Words",
+    "tagline": "Spells out any number up to the billions",
+    "language": "C++",
+    "started": "2025-01-21",
+    "github": "https://github.com/SanTiwari07/NumberToWordConverter"
+  },
+  {
+    "slug": "pagerank",
+    "name": "PageRank",
+    "tagline": "Ranks web pages by who links to them",
+    "language": "C",
+    "started": "2024-12-21",
+    "github": "https://github.com/SanTiwari07/PageRankAlgorithm"
+  },
+  {
+    "slug": "tic-tac-toe",
+    "name": "Tic-Tac-Toe",
+    "tagline": "My first game, for two players",
+    "language": "C",
+    "started": "2024-12-10",
+    "github": "https://github.com/SanTiwari07/SimpleTicTacToe"
+  }
+]

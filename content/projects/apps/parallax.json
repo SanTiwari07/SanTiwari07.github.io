@@ -1,0 +1,40 @@
+{
+  "name": "Parallax",
+  "tagline": "Passes a signed report from phone to phone when there is no network",
+  "started": "2026-12-13",
+  "status": "Concept",
+  "color": "#503d14",
+  "summary": "Parallax is a concept for safety drills in places with no signal. One phone signs an observation, a passing phone carries it to the coordinator, and a signed receipt travels back.",
+  "body": [
+    "The website walks through one incident from start to finish: saving the report, relaying it, finding the bay without GPS and proving it was delivered.",
+    "Everything you see in the walkthrough is simulated in the browser. The Android app is planned, not built."
+  ],
+  "highlights": [
+    "Interactive six-step relay between three phones",
+    "Three ways to find a position indoors: a printed marker, motion, or a tap",
+    "A phone you can operate on the page, drawn in CSS 3D"
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "CSS 3D",
+    "Android (planned)"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Parallax",
+    "demo": "https://parallex-iqoo.vercel.app",
+    "video": "https://youtu.be/1gXZFdbBEXQ"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Parallax/main/assets/screenshots/site_hero.png",
+    "alt": "Parallax walkthrough website: beyond the reach of networks",
+    "width": 1440,
+    "height": 900
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

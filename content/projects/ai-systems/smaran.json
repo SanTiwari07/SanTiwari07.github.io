@@ -1,0 +1,45 @@
+{
+  "name": "Smaran",
+  "tagline": "Offline-first memory and intelligence for edge fleets, built on Qdrant Edge",
+  "started": "2026-09-26",
+  "color": "#5e2316",
+  "summary": "Smaran is offline-first memory and intelligence for edge fleets. It keeps working when the network vanishes, seals private notes on-device, and uses version vectors to flag clashing field reports instead of silently dropping one.",
+  "body": [
+    "Picture two maintenance technicians, or two rovers, sent into a network dead zone: a steel-reinforced basement, a remote mine, another planet. Each keeps working and writing reports. When they reconnect, most systems keep the last write and lose the other. Smaran flags the conflict instead.",
+    "Built on Qdrant Edge on every device and Qdrant Server as the fleet hub."
+  ],
+  "highlights": [
+    "Local vector search keeps working with no network",
+    "Private notes are sealed on-device by construction",
+    "Mathematical version vectors detect and surface conflicting reports",
+    "Mission-control dashboard, measured benchmarks and CI"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "Qdrant Edge",
+    "Qdrant",
+    "SQLite"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Smaran",
+    "demo": "https://smaran-wheat.vercel.app",
+    "video": "https://youtu.be/7mSLadD4Kbs"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Smaran/main/docs/assets/dashboard_hero.png",
+    "alt": "Smaran mission control dashboard",
+    "width": 1280,
+    "height": 820
+  },
+  "team": [
+    {
+      "name": "Kanishka Salgude",
+      "github": "https://github.com/kanishkasalgude"
+    },
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

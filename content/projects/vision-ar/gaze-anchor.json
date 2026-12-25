@@ -1,0 +1,38 @@
+{
+  "name": "GazeAnchor",
+  "tagline": "AR controls that adapt to a seated wearer's comfortable range of head motion",
+  "started": "2026-11-25",
+  "color": "#0d2b2c",
+  "summary": "GazeAnchor is a Snap Spectacles Lens that brings controls for distant room objects into a seated wearer's comfortable range of head motion. Visual tethers connect each nearby control to the object it operates.",
+  "body": [
+    "A guided sweep measures how far the wearer can comfortably turn in each direction. In a Lens Studio Preview trial with restricted head motion, the fixed layout made one of three controls reachable and the adaptive layout made all three reachable."
+  ],
+  "highlights": [
+    "Adapts the placement of lamp, fan and care beacon controls to measured head motion",
+    "Supports head dwell and a simulated switch for selecting actions",
+    "Shows acknowledgement for a care request and points back to the beacon if it is outside the view",
+    "Passed all 12 LEAF scenarios in Lens Studio Preview"
+  ],
+  "stack": [
+    "TypeScript",
+    "Lens Studio",
+    "Snap Spectacles",
+    "LEAF"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/GazeAnchor",
+    "video": "https://youtu.be/TXR-9WyQL4g"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/GazeAnchor/main/devpost/evidence/adaptive-tethers.png",
+    "alt": "Lens Studio Preview showing three reachable room controls with adaptive tethers",
+    "width": 760,
+    "height": 774
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "Ovio",
+  "tagline": "Edits your footage in DaVinci Resolve from one sentence",
+  "started": "2026-09-09",
+  "color": "#2a234c",
+  "summary": "Ovio takes raw footage and a plain instruction, such as “cut a fast 9:16 Reel with bold subtitles”, and plans, runs and checks the edit in DaVinci Resolve.",
+  "body": [
+    "Eight agents each have one job, from understanding the request and studying the footage to checking the finished render. If a step fails, a correction agent plans a repair and tries again.",
+    "Delivery specs such as aspect ratio and loudness are looked up on the web instead of being guessed."
+  ],
+  "highlights": [
+    "Gemini reads keyframes to judge shots and scenes",
+    "Edit plans are validated for overlapping timecodes before anything runs",
+    "Drives DaVinci Resolve through its scripting API",
+    "Checks the render’s duration, aspect ratio and quality"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "Gemini",
+    "Google Cloud",
+    "DaVinci Resolve"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Ovio",
+    "video": "https://youtu.be/B8040l4kvBw"
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

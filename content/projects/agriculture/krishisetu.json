@@ -1,0 +1,46 @@
+{
+  "name": "KrishiSetu",
+  "tagline": "Blockchain-based agricultural supply chain with farm-to-table traceability",
+  "started": "2025-09-06",
+  "color": "#1f3957",
+  "summary": "KrishiSetu is an agricultural supply chain management system that uses blockchain to bring transparency, traceability and trust from farm to table.",
+  "body": [
+    "KrishiSetu follows a crop from the farmer to the distributor, the shop and the buyer. Each step goes on a blockchain record, and a buyer can scan a QR code to see the whole journey."
+  ],
+  "highlights": [
+    "QR code tracking from farm to shelf",
+    "Separate dashboards for farmers, distributors, retailers and customers",
+    "Records kept on Ethereum so they cannot be quietly changed"
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "Solidity",
+    "Ethereum",
+    "Firebase"
+  ],
+  "links": {
+    "github": "https://github.com/KrishiSahAI/KrishiSetu",
+    "demo": "https://sih-agro-chain.web.app"
+  },
+  "team": [
+    {
+      "name": "Kanishka Salgude",
+      "github": "https://github.com/kanishkasalgude"
+    },
+    {
+      "name": "Srujan Satav",
+      "github": "https://github.com/sruj08"
+    },
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    },
+    {
+      "name": "Mridul Bansal"
+    },
+    {
+      "name": "Harshad Dhavane"
+    }
+  ]
+}

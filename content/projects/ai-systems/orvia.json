@@ -1,0 +1,38 @@
+{
+  "name": "Orvia",
+  "tagline": "An AI receptionist that must pass its safety checks before it answers your phone",
+  "started": "2026-12-21",
+  "status": "In development",
+  "color": "#332388",
+  "summary": "Orvia lets a business owner describe the job, choose a voice and give an AI agent a phone number. The idea at its centre: no agent goes live until it has proved it can do the job.",
+  "body": [
+    "The landing page, accounts, conversation engine, safety rules and in-browser preview calls are built. The hiring flow, real phone calls and the owner dashboard are still to come.",
+    "It runs on your own computer, and you can try a complete scripted practice call without any account or key."
+  ],
+  "highlights": [
+    "Practice mode plays a whole call, free, with nothing leaving your computer",
+    "Safety rules are enforced by the server",
+    "Demo salon included, with owner and admin logins"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "Gemini",
+    "Deepgram"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Orvia"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Orvia/main/docs/screenshots/stage-1/desktop-first-view.jpg",
+    "alt": "Orvia landing page with a sample call",
+    "width": 1440,
+    "height": 900
+  },
+  "team": [
+    {
+      "name": "Aayush Aade",
+      "github": "https://github.com/AayushAade"
+    }
+  ]
+}

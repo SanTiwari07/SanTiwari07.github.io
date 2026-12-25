@@ -1,0 +1,37 @@
+[
+  {
+    "key": "security",
+    "name": "Security & Fintech",
+    "blurb": "Tools that catch fake apps, scams, risky packages and payments that should not go through."
+  },
+  {
+    "key": "hardware",
+    "name": "Hardware & Embedded",
+    "blurb": "Boards, sensors and cameras working on real roads, bins and plants."
+  },
+  {
+    "key": "vision-ar",
+    "name": "Computer Vision & AR",
+    "blurb": "Software that measures what a camera sees, and lenses for Snap Spectacles."
+  },
+  {
+    "key": "agriculture",
+    "name": "Agriculture & Climate",
+    "blurb": "Satellite images, field records and models for farms and villages in India."
+  },
+  {
+    "key": "ai-systems",
+    "name": "AI Agents & Systems",
+    "blurb": "Assistants and agents that stay inside fixed rules, some of them fully offline."
+  },
+  {
+    "key": "video",
+    "name": "Video & Creator Tools",
+    "blurb": "Scripts into Reels, long videos into Shorts, and edits from one sentence."
+  },
+  {
+    "key": "apps",
+    "name": "Apps & Platforms",
+    "blurb": "Booking, planning, housing and learning, plus two phone concepts."
+  }
+]

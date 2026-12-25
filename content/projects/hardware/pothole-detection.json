@@ -1,0 +1,42 @@
+{
+  "name": "IPDS: Intelligent Pothole Detection System",
+  "short": "Pothole Detection (IPDS)",
+  "tagline": "Real-time pothole detection with YOLOv8, dual ESP32 and accelerometer fusion",
+  "started": "2026-01-21",
+  "color": "#5e212c",
+  "summary": "A low-cost dual-ESP32 and YOLOv8 rig that detects potholes in real time, tracks them, confirms each one with an accelerometer, and logs it with a severity score, GPS position and timestamp.",
+  "body": [
+    "Most pothole projects stop at drawing a box on an image. IPDS goes all the way from the camera to a geo-tagged, severity-ranked maintenance log. A pothole is logged only when the camera sees it and the car feels it.",
+    "The work is written up as a research preprint, “Real-Time Pothole Detection Based on Vision-Dominant Sensor Fusion and Dual ESP32 Architecture”, published on Zenodo."
+  ],
+  "highlights": [
+    "YOLOv8m fine-tuned for potholes: 81.7% mAP@0.5, 82.3% precision and 74.4% recall",
+    "SORT tracking (Kalman filter and Hungarian matching) gives every pothole one stable ID, so it is counted once",
+    "An MPU6050 accelerometer burst confirms the impact before anything is logged",
+    "CSV log with GPS, RTC timestamp, a 0–1 severity score and an annotated video",
+    "Custom sensor-node PCB designed in KiCad, plus a Wokwi simulation and a Colab quick start",
+    "Two ESP32 boards and common modules, for under ₹2,500 a unit"
+  ],
+  "stack": [
+    "Python",
+    "YOLOv8",
+    "OpenCV",
+    "SORT",
+    "ESP32",
+    "ESP32-CAM",
+    "MPU6050",
+    "KiCad"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PotHoleDetection",
+    "website": "https://santiwari07.github.io/PotHoleDetection/",
+    "simulation": "https://wokwi.com/projects/453817129999607809",
+    "paper": "https://zenodo.org/records/20760578"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/PotHoleDetection/main/assets/hardware/assembled-rig.jpg",
+    "alt": "Assembled dual-ESP32 pothole detection rig",
+    "width": 720,
+    "height": 960
+  }
+}

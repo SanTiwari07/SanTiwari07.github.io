@@ -1,0 +1,30 @@
+{
+  "name": "LeetCode Tracker",
+  "tagline": "Chrome extension that saves your LeetCode submissions to GitHub automatically",
+  "started": "2026-10-19",
+  "color": "#2b2f3f",
+  "summary": "LeetCode Tracker is a Chrome extension that saves every LeetCode problem you attempt to your own GitHub repo, sorted by topic, with a dashboard of what you have solved and what is left.",
+  "body": [
+    "It runs inside your logged-in LeetCode tab and talks only to leetcode.com and the GitHub API. It keeps my own LeetCodeSolved repository up to date."
+  ],
+  "highlights": [
+    "Saves every submission, accepted or not, as soon as it is judged",
+    "Imports your whole LeetCode history in one click",
+    "Sorts problems into folders by topic",
+    "Dashboard with totals, unsolved problems and monthly progress"
+  ],
+  "stack": [
+    "JavaScript",
+    "Chrome Extension",
+    "GitHub API"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/LeetCodeTracker"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/LeetCodeTracker/main/docs/images/solutions-repo.png",
+    "alt": "Solutions repository organised by LeetCode Tracker",
+    "width": 1000,
+    "height": 599
+  }
+}

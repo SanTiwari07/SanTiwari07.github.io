@@ -1,0 +1,27 @@
+{
+  "name": "AgroStruxure",
+  "tagline": "Solar pump controller that moves surplus solar power from irrigation to farm-gate cold storage",
+  "started": "2026-10-02",
+  "status": "Proposal",
+  "color": "#194761",
+  "summary": "AgroStruxure is a design for an edge controller and software package that turns a solar pump inverter into a small farm energy hub: it stops irrigation once the crop has its water and sends the surplus solar power to a shared cold store.",
+  "body": [
+    "Solar power from PM-KUSUM pumps is free to the farmer, so nothing limits pumping and groundwater falls. Once irrigation is right-sized, about 63% of a 4.8 kWp array's output sits idle, while 8.37% of perishable produce rots at the farm gate for lack of chilling.",
+    "An ESP32-S3 controller works out the crop's water entitlement with FAO-56, watches soil moisture, stops the pump at field capacity, and switches the array through interlocked contactors to a 2 MT phase-change cold store shared by four farms. Designed with my team Paladrex as an extension of Schneider Electric's EcoStruxure; the repository holds the specifications, research, impact model and pitch deck."
+  ],
+  "highlights": [
+    "FAO-56 Penman-Monteith water entitlement with dual-depth soil moisture probes",
+    "Modbus RTU control of the Altivar ATV320 solar VFD from an ESP32-S3",
+    "Controlled zero-current changeover between pump and chiller through interlocked TeSys D contactors",
+    "Executable impact model behind every number in the pitch"
+  ],
+  "stack": [
+    "ESP32-S3",
+    "Modbus RTU",
+    "Python",
+    "IoT"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/AgroStruxure"
+  }
+}

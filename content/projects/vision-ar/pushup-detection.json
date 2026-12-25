@@ -1,0 +1,25 @@
+{
+  "name": "Push-up Counter",
+  "tagline": "Webcam push-up counter using pose detection in the browser",
+  "started": "2026-01-08",
+  "color": "#5e2943",
+  "summary": "Push-Up Detection uses a webcam feed to detect human body keypoints and counts push-ups from body movement, entirely in the browser.",
+  "body": [
+    "PoseNet tracks your nose, shoulders and wrists. When your head goes down past a threshold and comes back up, that is one push-up. A companion project, Skeleton Detection, draws the whole pose."
+  ],
+  "highlights": [
+    "Runs in the browser with just a webcam",
+    "Counts a push-up only after a full down and up movement",
+    "Reset button and tuning values on screen"
+  ],
+  "stack": [
+    "JavaScript",
+    "p5.js",
+    "ml5.js",
+    "PoseNet"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PushUpDetection",
+    "demo": "https://santiwari07.github.io/PushUpDetection/"
+  }
+}

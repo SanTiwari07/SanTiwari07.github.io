@@ -1,0 +1,45 @@
+{
+  "name": "AcousticMirror",
+  "tagline": "AR lens for Snap Spectacles that shows where your speakers' sound bounces off the room",
+  "started": "2026-11-03",
+  "color": "#17354b",
+  "summary": "AcousticMirror is an AR lens for Snap Spectacles that does the studio mirror trick on your own. It works out where each speaker's sound reflects off the walls and desk on its way to your ears, shows the delay and the frequency it cancels, and guides you to place absorber panels.",
+  "body": [
+    "Sound from a studio monitor reaches your ears twice: straight, and after bouncing off a side wall or the desk. The late copy cancels some frequencies and the mix sounds hollow. Engineers find the bounce point by sliding a mirror along the wall, which needs a second person.",
+    "On Spectacles your head is the listening position, so the lens takes the place of that second person. The reflection points are recomputed every frame from where your head is, so the rings move with you as you walk.",
+    "Snap Inc. awarded AcousticMirror third place at Learn AR with SPECS (October 2026), hosted on Devpost, from a top-10 shortlist. We earned a $500 team prize.",
+    "All six automated LEAF scenarios passed in Lens Studio Preview. Real-room scanning and on-device testing are next."
+  ],
+  "highlights": [
+    "Guides speaker placement to a 60° listening triangle",
+    "An image-source solver finds the left wall, right wall and desk reflection for each speaker, every frame",
+    "Each point shows its delay in milliseconds and the first frequency it cancels",
+    "Pinch and drag absorber panels onto the points to hear a simulated spatial-audio comparison",
+    "Displays only reflection points that fall within the modeled wall or desk boundaries"
+  ],
+  "stack": [
+    "TypeScript",
+    "Lens Studio",
+    "Snap Spectacles",
+    "Spectacles Interaction Kit",
+    "Spectacles UI Kit",
+    "Spatial audio"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/AcousticMirrorLens",
+    "video": "https://youtu.be/rUffGjGU8b4",
+    "devpost": "https://devpost.com/software/acousticmirror-see-where-sound-goes-wrong-fix-it-yourself"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/AcousticMirrorLens/main/docs/brand/banner.png",
+    "alt": "AcousticMirror: the studio mirror trick, alone. A left wall reflection arrives 3.2 ms late and cancels near 157 Hz",
+    "width": 2560,
+    "height": 840
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "BaitCheck",
+  "tagline": "Bilingual scam-safety practice and a rule-based message and UPI checker",
+  "started": "2026-11-22",
+  "color": "#154a59",
+  "summary": "BaitCheck helps families, older adults and students practise spotting scams through fictional scenarios and check suspicious messages or payment links with a rule-based checker.",
+  "body": [
+    "Practise in English or Hindi without a login: fictional scam calls, fake electricity notices and UPI refund traps, one step at a time. A large-text option and shareable links make it easy to use with family."
+  ],
+  "highlights": [
+    "Eight multi-step scam simulations, plus quick timed rounds",
+    "Checks a pasted message, link or UPI string for warning signs with fixed rules",
+    "Never asks for a password, OTP or UPI PIN, and never stores the message you paste"
+  ],
+  "stack": [
+    "JavaScript",
+    "Node.js",
+    "Express",
+    "SQLite"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/BaitCheck",
+    "demo": "https://baitcheck.embarko.app/",
+    "video": "https://www.youtube.com/shorts/D_qZgbC9ias"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/BaitCheck/main/docs/screenshots/start-desktop.png",
+    "alt": "BaitCheck desktop start page with options to practise or check a suspicious message",
+    "width": 2560,
+    "height": 1600
+  }
+}

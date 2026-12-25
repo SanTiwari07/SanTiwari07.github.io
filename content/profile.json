@@ -1,0 +1,45 @@
+{
+  "site": "https://santiwari07.github.io",
+  "google_verification": "Kd4qy_v7eZxDXbZWmEYi1RAqnSe9DXiDpP45ADvpNmk",
+  "github_user": "SanTiwari07",
+  "name": "Sanskar Tiwari",
+  "handle": "santiwari07",
+  "email": "sanskartiwari.work07@gmail.com",
+  "headline": "I build AI that works outside the lab.",
+  "role": "Partner & Associate at MindstriX. Electronics and Telecommunication student at PICT Pune, class of 2028.",
+  "about": [
+    "I build AI that works outside the lab: a sandbox that unmasks fake banking apps, a road rig that only logs a pothole when the camera sees it and the car feels it, and satellite tools that score the health of a village.",
+    "The common thread is software, hardware and machine learning working together, with fixed rules making the final call wherever money, safety or crops are at stake."
+  ],
+  "facts": [
+    ["Studying", "Electronics and Telecommunication Engineering at PICT Pune, class of 2028. CGPA 9.31."],
+    ["Working", "Partner & Associate at MindstriX Technologies LLP since September 2026, after joining as a Software Engineer Intern in March 2026. LLM integration, API development and AI R&D."],
+    ["Focus", "Computer vision, embedded AI and LLM systems that run close to the hardware, on phones, microcontrollers and cameras."],
+    ["Open to", "Internships and collaborations."]
+  ],
+  "paper": {
+    "title": "Real-Time Pothole Detection Based on Vision-Dominant Sensor Fusion and Dual ESP32 Architecture",
+    "detail": "Preprint on Zenodo, DOI 10.5281/zenodo.20760578",
+    "url": "https://zenodo.org/records/20760578",
+    "project": "pothole-detection"
+  },
+  "links": [
+    ["GitHub", "https://github.com/SanTiwari07"],
+    ["LinkedIn", "https://www.linkedin.com/in/santiwari07"],
+    ["Portfolio", "https://santiwari07.qzz.io/"],
+    ["YouTube", "https://www.youtube.com/@santiwari07"],
+    ["Instagram", "https://www.instagram.com/sanskarmakesstuff/"],
+    ["Kaggle", "https://www.kaggle.com/santiwari07"],
+    ["LeetCode", "https://leetcode.com/u/santiwari07/"]
+  ],
+  "featured": [
+    "sudarshan",
+    "pothole-detection",
+    "narrareel",
+    "gramdrishti",
+    "acoustic-mirror",
+    "pyro-gate"
+  ],
+  "ignore_repos": ["SanTiwari07", "SanTiwari07.github.io", "Portfolio", "Pramaan"],
+  "moved": { "parallex": "parallax" }
+}

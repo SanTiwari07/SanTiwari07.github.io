@@ -1,0 +1,44 @@
+{
+  "name": "GramDrishti",
+  "tagline": "Satellite and AI climate intelligence for Indian villages",
+  "started": "2026-06-26",
+  "color": "#194035",
+  "summary": "GramDrishti monitors Indian villages using satellite imagery and geospatial data. It tracks water, vegetation, land cover and climate to produce a Village Health Score and local-language recommendations for Gram Panchayats, farmers and NGOs.",
+  "body": [
+    "Climate risks like drought, falling groundwater and vegetation loss build up slowly, and village bodies rarely have the data to see them early. GramDrishti turns free satellite data into a simple score and clear advice in the local language, so action can start before the damage is done.",
+    "Built with my teammate Shweta Patil for HackVenture 2026, a national hackathon by Sponfest, where it won 1st place in the Agritech domain."
+  ],
+  "highlights": [
+    "One Village Health Score out of 100, built from water, vegetation, climate, flood readiness and land use",
+    "Yearly trends from 2022 to 2026 for every measure",
+    "Suggested actions and matching government schemes, in English, Hindi or Marathi",
+    "The numbers come from code; Gemini only explains them, and missing data is said out loud"
+  ],
+  "stack": [
+    "TypeScript",
+    "Python",
+    "Google Earth Engine",
+    "Sentinel-2",
+    "Open-Meteo",
+    "Gemini"
+  ],
+  "links": {
+    "github": "https://github.com/Shwetapatil13/GramDrishti",
+    "demo": "https://gram-drishti.vercel.app/",
+    "video": "https://youtu.be/FH3spiMOgDQ"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/GramDrishti/main/docs/screenshots/04-ndvi-overview.jpg",
+    "alt": "GramDrishti showing vegetation health for Mulshi taluka from a Sentinel-2 image",
+    "width": 1440,
+    "height": 900
+  },
+  "team": [
+    {
+      "name": "Shweta Patil",
+      "url": "https://www.linkedin.com/in/shweta-patil-5b69b235b/",
+      "github": "https://github.com/Shwetapatil13"
+    }
+  ],
+  "thanks": "A big thank you to Shweta Patil for her support throughout GramDrishti. She started this project, and her ideas, hard work and steady encouragement shaped what it became. Winning 1st place was a team effort, and GramDrishti would not exist without her."
+}

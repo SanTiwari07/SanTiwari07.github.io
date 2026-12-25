@@ -1,0 +1,42 @@
+{
+  "name": "Bhumi",
+  "tagline": "Crop health investigation from satellite imagery with tamper-evident field records",
+  "started": "2026-10-17",
+  "color": "#213260",
+  "summary": "Satellites flag the field. Bhumi says why, names the one check that settles it, and seals the evidence so nobody can quietly change it later.",
+  "body": [
+    "Sentinel-2 photographs every field on Earth about every five days for free, but a red patch is not a diagnosis. It could be cloud, a harvest on schedule, a district-wide heatwave or a failing drip line on one farm. Field officers who look after hundreds of farms cannot visit every alert, so they stop trusting the alerts.",
+    "Monitoring records are also easy to bend: kept in an ordinary database, they can be edited after the fact or claimed twice. Bhumi uses satellite imagery, weather data and verifiable field records to detect crop stress, identify probable causes and recommend the next best field check, and it seals the evidence."
+  ],
+  "highlights": [
+    "Runs on real Sentinel-2 imagery and Open-Meteo weather for 150 fields in Niphad, Nashik (Maharashtra)",
+    "In that area it explained 42 of 68 alerts without a visit; the other 26 come with a likely cause and one cheap check",
+    "Evidence is sealed with SHA-256 and a Merkle root that can be anchored on Ethereum Sepolia",
+    "Fixed code ranks the causes, and Gemini only writes the summary"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "Sentinel-2",
+    "Open-Meteo",
+    "Gemini",
+    "Solidity"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Bhumi",
+    "demo": "https://bhumi-inky.vercel.app",
+    "video": "https://youtu.be/mRwxYrN4xyk"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Bhumi/main/docs/screens/02-overview.jpg",
+    "alt": "Bhumi overview of monitored fields",
+    "width": 2880,
+    "height": 1800
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

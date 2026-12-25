@@ -1,0 +1,40 @@
+{
+  "name": "Nova",
+  "tagline": "Autonomous household commerce agent with a deterministic safety gate",
+  "started": "2026-09-11",
+  "color": "#4c2547",
+  "summary": "Nova is an autonomous household commerce agent: it tracks household consumption, reorders essentials before they run out, and deliberately refuses to spend when stock is healthy.",
+  "body": [
+    "Keeping track of household inventory and small daily purchases is an invisible, constant burden. Nova takes it over while keeping spending safe.",
+    "The agent runtime is separated from a pre-commit safety gate, so probabilistic reasoning never moves money on its own."
+  ],
+  "highlights": [
+    "Predictive restock, for example reordering milk based on live consumption rate",
+    "Intelligent restraint: chooses to do nothing when pantry stock is healthy",
+    "Say “I want to make Maggi tonight” and it buys only what is missing",
+    "Deterministic safety gate checks every order before it is placed"
+  ],
+  "stack": [
+    "Python",
+    "TypeScript",
+    "AWS Strands Agents",
+    "Amazon Bedrock"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Nova",
+    "demo": "https://nova-peach9899.vercel.app/",
+    "video": "https://youtu.be/zKYA4fBOfJ0"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Nova/main/docs/nova_system_architecture.png",
+    "alt": "Nova system architecture diagram",
+    "width": 1920,
+    "height": 1080
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

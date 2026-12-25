@@ -1,0 +1,31 @@
+{
+  "name": "Smart Solar Panel",
+  "tagline": "Sun-tracking solar panel with Arduino, LDR sensors and a servo",
+  "started": "2025-05-19",
+  "color": "#784a14",
+  "summary": "A smart solar panel that uses an Arduino UNO, LDR sensors and a servo motor to follow the direction of sunlight and adjust the panel's angle.",
+  "body": [
+    "Two light sensors compare brightness on each side, and the servo turns the panel toward the brighter side to collect more energy."
+  ],
+  "highlights": [
+    "Follows the sun on one axis",
+    "Compares two light sensors and turns a servo",
+    "Built on an Arduino UNO"
+  ],
+  "stack": [
+    "C++",
+    "Arduino UNO",
+    "LDR",
+    "Servo"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/SmartSolarPanel"
+  },
+  "image": {
+    "src": "https://github.com/user-attachments/assets/c684836d-c00c-48a8-8b88-aa59c9a6a004",
+    "alt": "The finished solar tracker, with a small panel on a servo mount",
+    "width": 720,
+    "height": 1280
+  },
+  "team_note": "a team of six"
+}

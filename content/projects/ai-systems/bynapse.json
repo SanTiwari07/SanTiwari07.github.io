@@ -1,0 +1,37 @@
+{
+  "name": "Bynapse",
+  "tagline": "A voice assistant for smart glasses that keeps working offline",
+  "started": "2026-12-19",
+  "status": "Prototype",
+  "color": "#143a4d",
+  "summary": "Bynapse is an Android prototype of an assistant for B by Lenskart smart glasses, with the phone standing in for the glasses. It remembers plans, reads signs and keeps a packing list without a network.",
+  "body": [
+    "Gemma runs on the phone, while a Kotlin core decides what to remember, when to ask first and which words may leave the device. Questions that need fresh information wait until the signal returns.",
+    "Ask about something you never mentioned and it says it does not know, instead of guessing."
+  ],
+  "highlights": [
+    "14 of 15 turns stayed on the phone in the recorded metro test",
+    "Private details such as a PIN are removed before a search is sent",
+    "Shows the saved entry behind each answer, and what every cloud call cost",
+    "Understands English and Hindi in the same conversation",
+    "121 privacy and routing cases in the test suite"
+  ],
+  "stack": [
+    "Kotlin",
+    "Android",
+    "Gemma",
+    "LiteRT-LM",
+    "Python"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/Bynapse",
+    "demo": "https://main.d1i1uo91g4vze7.amplifyapp.com/",
+    "video": "https://youtu.be/UCR9wX7WliA"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Bynapse/main/readme/brand/banner.jpg",
+    "alt": "Bynapse banner: Buddy keeps talking when the signal drops",
+    "width": 2172,
+    "height": 724
+  }
+}

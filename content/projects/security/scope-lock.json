@@ -1,0 +1,39 @@
+{
+  "name": "ScopeLock",
+  "tagline": "Turns client change requests into PayPal invoices and unlocks work after payment",
+  "started": "2026-10-28",
+  "color": "#163e5e",
+  "summary": "ScopeLock helps teams price out-of-scope requests, show their impact on the project timeline and track payment before starting the extra work.",
+  "body": [
+    "Paste a client message such as “can we also add a gift-card page?” and ScopeLock lists the extra work, prices it from your rate card and sends a PayPal invoice. The new tasks stay locked on the timeline until it is paid.",
+    "Everything runs in the PayPal sandbox or a local simulator, with made-up data. No real money moves."
+  ],
+  "highlights": [
+    "Turns a client message into reviewable line items with source quotes and prices",
+    "Locks added tasks on the timeline until the invoice is paid",
+    "Checks payout conditions before sending a batch to the contractors"
+  ],
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "PayPal APIs",
+    "Gemini"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/ScopeLock",
+    "demo": "https://scopelock-536j.onrender.com",
+    "video": "https://youtu.be/MU3-c1BZmq0"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/ScopeLock/main/docs/screenshots/07-new-work-locked.jpg",
+    "alt": "ScopeLock project timeline with three change-request tasks locked pending payment",
+    "width": 1568,
+    "height": 1068
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Electronics Component Detector",
+  "tagline": "Custom YOLO model that recognises Arduino and IoT components in real time",
+  "started": "2025-08-24",
+  "color": "#3f2d53",
+  "summary": "A custom-trained YOLO model for real-time detection and classification of common electronic components used in Arduino and IoT projects, reaching 83.8% mAP@0.5.",
+  "body": [
+    "Trained on a curated dataset of components found on a typical maker's bench, the model is suited to both learning and practical use."
+  ],
+  "highlights": [
+    "83.8% mAP@0.5 on the curated dataset",
+    "Real-time detection of common Arduino and IoT parts",
+    "My first custom YOLO model, trained end to end"
+  ],
+  "stack": [
+    "Python",
+    "YOLO",
+    "Ultralytics",
+    "OpenCV"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/FirstCustomYOLOModel"
+  },
+  "image": {
+    "src": "https://github.com/user-attachments/assets/be2fe590-aff6-458a-a199-5ede979358c1",
+    "alt": "Validation images with electronic components identified by the trained YOLO model",
+    "width": 1920,
+    "height": 1920
+  }
+}

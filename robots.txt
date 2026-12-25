@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://santiwari07.github.io/sitemap.xml

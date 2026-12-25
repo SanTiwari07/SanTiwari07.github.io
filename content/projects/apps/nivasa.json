@@ -1,0 +1,39 @@
+{
+  "name": "Nivasa",
+  "tagline": "Finds hostels and PGs in Pune by what a month there really costs",
+  "started": "2026-10-18",
+  "color": "#6e3121",
+  "summary": "Nivasa ranks hostels and PGs around Pune by the whole month, not just the rent: food, commute, electricity, and what is within walking distance.",
+  "body": [
+    "A cheaper room can cost more once you add an auto ride to college and a mess for meals. Tell Nivasa where you study, your budget, how you travel and what you eat, and it explains why each place fits and what the listing leaves out.",
+    "I contributed the real listings from OpenStreetMap and Overture Maps, and worked on the mobile layout."
+  ],
+  "highlights": [
+    "515 real places from OpenStreetMap and Overture Maps, each traceable to its source",
+    "Adds up rent, food, travel and electricity for a true monthly cost",
+    "Shows “Not reported” when a value is missing, never a guess",
+    "Compares stays side by side"
+  ],
+  "stack": [
+    "React",
+    "TypeScript",
+    "Python",
+    "OpenStreetMap",
+    "Overture Maps"
+  ],
+  "links": {
+    "github": "https://github.com/Shambhavi500/Nivasa"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/Nivasa/main/docs/screenshots/02-results.jpg",
+    "alt": "Nivasa results ranking stays near COEP Technological University on a map of Pune",
+    "width": 1440,
+    "height": 900
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

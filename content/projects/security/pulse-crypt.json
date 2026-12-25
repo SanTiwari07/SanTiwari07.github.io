@@ -1,0 +1,41 @@
+{
+  "name": "PulseCrypt",
+  "tagline": "Shows which npm packages could haunt your code, with the evidence",
+  "started": "2026-12-04",
+  "color": "#2a1e34",
+  "summary": "PulseCrypt reads a package-lock.json or package.json and scores every dependency from 0 to 100, combining known vulnerabilities with package age, ownership changes and install scripts.",
+  "body": [
+    "Tools like npm audit work well for published CVEs, but supply-chain risk often shows up earlier: packages left unmaintained, maintainers who change suddenly, or scripts that run on install. PulseCrypt puts those signals next to the CVE evidence.",
+    "The score comes from five fixed rule modules, with no language model involved. When a source cannot be reached, the result says “unavailable” instead of passing silently."
+  ],
+  "highlights": [
+    "Checks OSV advisories, the npm registry and deps.dev",
+    "Draws dependencies as a crypt map, with a sortable table that shows the same data",
+    "Previews replacement code for lodash, request and moment",
+    "Exports a manifest for its companion command-line tool, PulseCrypt Crew Exorcist"
+  ],
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "OSV",
+    "npm registry",
+    "deps.dev"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PulseCrypt",
+    "demo": "https://pulse-crypt.vercel.app",
+    "video": "https://youtu.be/d-CiM14Vayw"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/PulseCrypt/main/docs/screenshots/crypt-desktop.png",
+    "alt": "PulseCrypt start page with its dependency scanner",
+    "width": 1440,
+    "height": 900
+  },
+  "team": [
+    {
+      "name": "Shambhavi Patil",
+      "github": "https://github.com/Shambhavi500"
+    }
+  ]
+}

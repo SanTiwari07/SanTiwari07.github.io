@@ -1,0 +1,26 @@
+{
+  "name": "PrepForge",
+  "tagline": "Adaptive placement preparation for SDE-1 and new-grad roles",
+  "started": "2026-10-11",
+  "color": "#30333b",
+  "summary": "PrepForge is an adaptive, evidence-based preparation platform for fresher (SDE-1 and new-grad) roles at big product companies.",
+  "body": [
+    "It teaches, makes you practise, keeps evidence of what you can do and schedules revision. It covers DSA, SQL and DBMS, OOP in C++ and Java, operating systems, networks, system design and DevOps.",
+    "SQL runs for real in the browser. C++ and Java problems are solved on LeetCode and self-reported, and those results are labelled as such. There is no AI in it, and your progress stays in your browser."
+  ],
+  "highlights": [
+    "SQL exercises graded on sample data and hidden edge cases",
+    "Hints written by hand, not generated",
+    "No account needed, with export and import for backups"
+  ],
+  "stack": [
+    "TypeScript",
+    "React",
+    "Vite",
+    "SQLite (WebAssembly)"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/PrepForge",
+    "demo": "https://prep-forge-omega.vercel.app"
+  }
+}

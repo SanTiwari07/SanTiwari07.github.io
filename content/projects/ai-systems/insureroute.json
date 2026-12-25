@@ -1,0 +1,39 @@
+{
+  "name": "InsureRoute",
+  "tagline": "Supply-chain intelligence with weather-aware rerouting and dynamic insurance pricing",
+  "started": "2026-04-17",
+  "color": "#1a445a",
+  "summary": "InsureRoute connects predictive routing with financial hedging: it watches real-time weather, predicts transit disruptions, reroutes shipments and prices cargo insurance by actual route risk.",
+  "body": [
+    "Global logistics is fragile and cargo insurance is rigid. Alternate routes are found only after a delay happens, and shippers pay the same premium whether the truck crosses a clear highway or a flooded monsoon zone.",
+    "InsureRoute brings the scattered data together into one view for risk managers."
+  ],
+  "highlights": [
+    "Isolation Forest model that flags likely disruptions from weather, past delays and vehicle data",
+    "Finds the safest alternative route with NetworkX and A* search",
+    "Recalculates the cargo insurance premium as the risk changes",
+    "Disruption simulator for testing how the system reacts"
+  ],
+  "stack": [
+    "Python",
+    "React",
+    "Isolation Forest",
+    "NetworkX",
+    "OpenWeatherMap",
+    "Gemini"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/InsureRoute",
+    "video": "https://youtu.be/nwoMjzjFovo"
+  },
+  "team": [
+    {
+      "name": "Kanishka Salgude",
+      "github": "https://github.com/kanishkasalgude"
+    },
+    {
+      "name": "Srujan Satav",
+      "github": "https://github.com/sruj08"
+    }
+  ]
+}

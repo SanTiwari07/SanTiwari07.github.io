@@ -1,0 +1,34 @@
+{
+  "name": "Smart Traffic Flow Analyzer",
+  "tagline": "Traffic signals that adapt to live vehicle density using YOLOv8 and ESP32",
+  "started": "2025-09-18",
+  "color": "#293e54",
+  "summary": "A real-time traffic signal system that counts vehicles with YOLOv8 and SORT and changes green-light timing on the fly based on traffic density, with an ESP32 driving the signal display.",
+  "body": [
+    "Conventional traffic signals run on fixed timing plans that ignore real-time traffic. That wastes green time when roads are empty and causes congestion when they are full.",
+    "This system detects and tracks vehicles in a region of interest, averages density over a 5-second sliding window and adjusts the remaining green phase, within safe minimum and maximum bounds."
+  ],
+  "highlights": [
+    "Vehicle detection and tracking with YOLOv8 and SORT",
+    "Dynamic green time from a 5-second sliding average of vehicle density",
+    "Safety constraints keep green time within a configured range (for example 30–90 seconds)",
+    "Signal phase and countdown sent to an ESP32 over TCP for physical LEDs"
+  ],
+  "stack": [
+    "Python",
+    "YOLOv8",
+    "OpenCV",
+    "SORT",
+    "ESP32",
+    "TCP"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/SmartTrafficFlowAnalyzer"
+  },
+  "image": {
+    "src": "https://github.com/user-attachments/assets/a848f502-9981-404d-86c6-318361dd2e40",
+    "alt": "The ESP32 signal controller wired on a breadboard",
+    "width": 718,
+    "height": 1280
+  }
+}

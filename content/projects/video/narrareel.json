@@ -1,0 +1,35 @@
+{
+  "name": "NarraReel",
+  "tagline": "Turn your script into a Reel or Short with your own voice and word-synced captions",
+  "started": "2026-10-10",
+  "color": "#312647",
+  "summary": "NarraReel turns a script you wrote into a finished Reel, Short or YouTube video, narrated in a free AI voice or your own cloned voice, cut to the exact second, with word-by-word animated captions.",
+  "body": [
+    "Most faceless videos get skipped in the first two seconds: the voice sounds flat, the captions are a wall of text, and the clip runs longer than the format allows. NarraReel fixes those three things for the script you already wrote. It does not generate your content for you.",
+    "It runs on your own computer with no account or API key, and you can choose online or offline voices."
+  ],
+  "highlights": [
+    "Clone your own voice, or pick a ready-made one, and compare two deliveries side by side in Voice Studio",
+    "Exact length: ask for 60 seconds and get 60 seconds, by stretching the pauses between sentences first",
+    "Eleven caption presets and 20 bundled fonts, plus a transparent overlay export for your editor",
+    "Web app in the browser and a command-line interface"
+  ],
+  "stack": [
+    "Python",
+    "FastAPI",
+    "React",
+    "FFmpeg",
+    "Text-to-speech",
+    "Voice cloning"
+  ],
+  "links": {
+    "github": "https://github.com/SanTiwari07/NarraReel",
+    "video": "https://youtu.be/9aqRHCLlM5k"
+  },
+  "image": {
+    "src": "https://raw.githubusercontent.com/SanTiwari07/SanTiwari07/main/assets/flagship/narrareel-captions.webp",
+    "alt": "NarraReel caption styles with each word highlighted as it is spoken",
+    "width": 2000,
+    "height": 1125
+  }
+}
